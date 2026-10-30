@@ -1,0 +1,57 @@
+{
+  "output": "display-complete-learning-package-20261030.zip",
+  "size": 77290295,
+  "sha256": "d5dc2d1af94377caa83d5ebc156a9f678dd54bd32c11a620d62a735b9a32b64d",
+  "parts": [
+    {
+      "name": "learning-package.zip.part001",
+      "size": 8388608,
+      "sha256": "d29977d7230be830cd46a676be879fda564d14d621c38fbe5a5665197a34dea2"
+    },
+    {
+      "name": "learning-package.zip.part002",
+      "size": 8388608,
+      "sha256": "d1953389f7ee909ff1dbdca009ec61d5a5878128eccb7e57d4edd2083bbc758f"
+    },
+    {
+      "name": "learning-package.zip.part003",
+      "size": 8388608,
+      "sha256": "fb1786ef25a7f81aaaddfd9d00ab5db7bf06c3c338bc55f4d69cc92376831ec1"
+    },
+    {
+      "name": "learning-package.zip.part004",
+      "size": 8388608,
+      "sha256": "e4ee72e63029da68b5c495cc623248fd718cff41fc4ffb28309c88f6c831047f"
+    },
+    {
+      "name": "learning-package.zip.part005",
+      "size": 8388608,
+      "sha256": "1f8454bb4b26dc52336dfbb771ba879b76830b61cb842902018945bb08c19606"
+    },
+    {
+      "name": "learning-package.zip.part006",
+      "size": 8388608,
+      "sha256": "0e507b5f8cd007c7501a533c8e372de60fd4a3dd5fc377b70a6fa1221ede95ed"
+    },
+    {
+      "name": "learning-package.zip.part007",
+      "size": 8388608,
+      "sha256": "76c9040414e96104e87f00f63a248d5f5c13b8705c91a90bee79238703f325cd"
+    },
+    {
+      "name": "learning-package.zip.part008",
+      "size": 8388608,
+      "sha256": "0a6640228577c5b0ae2d7a1b5387a814d3b3354542dcbe9b1b24b7573e5e15a1"
+    },
+    {
+      "name": "learning-package.zip.part009",
+      "size": 8388608,
+      "sha256": "d359eedc4f6a27c5e0e5cd3572dd1b09ee08a30642e4f4eb4ab21ef65242e51a"
+    },
+    {
+      "name": "learning-package.zip.part010",
+      "size": 1792823,
+      "sha256": "1d55aa59e1e9fec40eef73c4b5cbf9647aab90f8c46cefa50bf26ee8eab26b82"
+    }
+  ]
+}

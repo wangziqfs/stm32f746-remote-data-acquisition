@@ -39,10 +39,10 @@ GitHub网页不会直接运行本地HTML。下载仓库后保留HTML、CSS、JS�
 
 ## 资料版本
 
-优先阅读 `docs/technical-manual`、当前工程README及SD说明。`docs/history`保留排障和旧版入门资料，旧GUI/量程/功能状态以当前工程与最新说明为准。重复的历史工程压缩包、构建缓存、原始内存转储、CubeMX安装包及与本课程无关的学习/求职资料不纳入项目。完整学习包作为Release附件保留，不在Git历史中重复存储嵌套工程ZIP。
+优先阅读 `docs/technical-manual`、当前工程README及SD说明。`docs/history`保留排障和旧版入门资料，旧GUI/量程/功能状态以当前工程与最新说明为准。重复的历史工程压缩包、构建缓存、原始内存转储、CubeMX安装包及与本课程无关的学习/求职资料不纳入项目。完整学习包保留在downloads中；日常使用firmware里的展开工程，压缩包用于完整材料下载。
 
 `ARCHIVE_MANIFEST.json`记录上传源文件与SHA256；`UPLOAD_VERIFICATION.json`记录本次整理核验。预编译镜像在 `artifacts/firmware`，使用前核对目标板及配套版本。未对解压后新目录作全套硬件重测。
 
 ## 完整下载
 
-[仓库所有源码与资料 ZIP](https://github.com/wangziqfs/stm32f746-remote-data-acquisition/archive/refs/heads/main.zip) · [最终学习包与报告附件](https://github.com/wangziqfs/stm32f746-remote-data-acquisition/releases/tag/v2026.10.30)
+[仓库所有源码与资料 ZIP](https://github.com/wangziqfs/stm32f746-remote-data-acquisition/archive/refs/heads/main.zip) · [完整学习包分卷与一键合并](downloads) · [Word课程报告](docs/report/学号_姓名_远程数据采集系统显示端_设计报告.docx)

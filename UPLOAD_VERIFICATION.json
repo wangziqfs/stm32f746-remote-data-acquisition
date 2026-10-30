@@ -30,5 +30,13 @@
     }
   ],
   "copies_unchanged_after_checks": true,
-  "excluded_generated_fixture": "firmware/display/tests/storage-test.img"
+  "excluded_generated_fixture": "firmware/display/tests/storage-test.img",
+  "learning_package": {
+    "split_parts": 10,
+    "native_windows_merge_test": true,
+    "all_part_hashes_verified": true,
+    "zip_crc_verified": true,
+    "size": 77290295,
+    "sha256": "d5dc2d1af94377caa83d5ebc156a9f678dd54bd32c11a620d62a735b9a32b64d"
+  }
 }

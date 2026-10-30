@@ -1,0 +1,19 @@
+{
+  "frames": 32,
+  "distinct_frames": 32,
+  "valid_frequency_frames": 32,
+  "frequency_hz_range": [
+    198.403,
+    201.242
+  ],
+  "mean_frequency_hz": 200.07203125,
+  "max_relative_frequency_error_percent": 0.7985000000000042,
+  "vpp_mv_range": [
+    574,
+    683
+  ],
+  "voltage_mv_range": [
+    927,
+    1610
+  ]
+}

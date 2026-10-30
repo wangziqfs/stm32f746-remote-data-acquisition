@@ -1,0 +1,130 @@
+$ErrorActionPreference = 'Stop'
+
+$root = Split-Path -Parent $PSScriptRoot
+
+function Read-ProjectText {
+    param([string]$RelativePath)
+    $path = Join-Path $root $RelativePath
+    if (Test-Path -LiteralPath $path) {
+        return Get-Content -Raw -LiteralPath $path
+    }
+    return ''
+}
+
+$ioc = Read-ProjectText 'Data_send.ioc'
+$main = Read-ProjectText 'Core\Src\main.c'
+$msp = Read-ProjectText 'Core\Src\stm32f7xx_hal_msp.c'
+$itHeader = Read-ProjectText 'Core\Inc\stm32f7xx_it.h'
+$itSource = Read-ProjectText 'Core\Src\stm32f7xx_it.c'
+$halConfig = Read-ProjectText 'Core\Inc\stm32f7xx_hal_conf.h'
+$functionHeader = Read-ProjectText 'Core\Inc\function.h'
+$functionSource = Read-ProjectText 'Core\Src\function.c'
+$uartHeader = Read-ProjectText 'Core\Inc\send_uart.h'
+$uartSource = Read-ProjectText 'Core\Src\send_uart.c'
+$halUartHeader = Read-ProjectText 'Drivers\STM32F7xx_HAL_Driver\Inc\stm32f7xx_hal_uart.h'
+$halUartExHeader = Read-ProjectText 'Drivers\STM32F7xx_HAL_Driver\Inc\stm32f7xx_hal_uart_ex.h'
+$halUartSource = Read-ProjectText 'Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_uart.c'
+$halUartExSource = Read-ProjectText 'Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_uart_ex.c'
+
+$failures = [System.Collections.Generic.List[string]]::new()
+
+function Require-Match {
+    param([string]$Text, [string]$Pattern, [string]$Message)
+    if ($Text -notmatch $Pattern) {
+        $failures.Add($Message)
+    }
+}
+
+function Reject-Match {
+    param([string]$Text, [string]$Pattern, [string]$Message)
+    if ($Text -match $Pattern) {
+        $failures.Add($Message)
+    }
+}
+
+Require-Match $ioc 'PC6\.Signal=USART6_TX' 'IOC missing PC6 USART6_TX'
+Require-Match $ioc 'PC7\.Signal=USART6_RX' 'IOC missing PC7 USART6_RX'
+Require-Match $ioc 'USART6\.BaudRate=115200' 'IOC USART6 baud is not 115200'
+Require-Match $ioc 'Dma\.USART6_TX\.[0-9]+\.Instance=DMA2_Stream6' 'IOC USART6 TX is not on DMA2 Stream6'
+Require-Match $ioc 'Dma\.USART6_TX\.[0-9]+\.Channel=DMA_CHANNEL_5' 'IOC USART6 TX is not DMA channel 5'
+Require-Match $ioc 'Dma\.USART6_TX\.[0-9]+\.Direction=DMA_MEMORY_TO_PERIPH' 'IOC USART6 TX DMA direction is wrong'
+
+Require-Match $halConfig '(?m)^#define\s+HAL_UART_MODULE_ENABLED\s*$' 'HAL UART module is not enabled'
+Require-Match $halUartHeader 'HAL_UART_Init' 'HAL UART driver header is missing'
+Require-Match $halUartExHeader 'HAL_UARTEx_' 'HAL UART extension header is missing'
+Require-Match $halUartSource 'HAL_UART_Transmit_DMA' 'HAL UART driver source is missing'
+Require-Match $halUartExSource 'HAL_UARTEx_' 'HAL UART extension source is missing'
+
+Require-Match $main 'UART_HandleTypeDef\s+huart6' 'main.c missing huart6'
+Require-Match $main 'DMA_HandleTypeDef\s+hdma_usart6_tx' 'main.c missing USART6 TX DMA handle'
+Require-Match $main 'huart6\.Init\.BaudRate\s*=\s*115200' 'USART6 baud is not 115200'
+Require-Match $main 'huart6\.Init\.WordLength\s*=\s*UART_WORDLENGTH_8B' 'USART6 word length is not 8 bits'
+Require-Match $main 'huart6\.Init\.StopBits\s*=\s*UART_STOPBITS_1' 'USART6 stop bits are not 1'
+Require-Match $main 'huart6\.Init\.Parity\s*=\s*UART_PARITY_NONE' 'USART6 parity is enabled'
+Require-Match $main 'huart6\.Init\.Mode\s*=\s*UART_MODE_TX_RX' 'USART6 is not full duplex'
+Require-Match $main 'huart6\.Init\.HwFlowCtl\s*=\s*UART_HWCONTROL_NONE' 'USART6 hardware flow control is enabled'
+Require-Match $main 'huart6\.Init\.OverSampling\s*=\s*UART_OVERSAMPLING_16' 'USART6 oversampling is not 16'
+Require-Match $main 'HAL_NVIC_SetPriority\s*\(\s*DMA2_Stream6_IRQn\s*,\s*1\s*,\s*0\s*\)' 'DMA2 Stream6 priority is not 1'
+Require-Match $main 'Send_uart_start\s*\(\s*\)' 'main does not start UART application reception'
+Require-Match $main 'CH1_process\s*\(\s*\)[\s\S]*CH2_process\s*\(\s*\)[\s\S]*Send_uart_process\s*\(\s*\)' 'main loop does not run UART after channel processing'
+
+Require-Match $msp '__HAL_RCC_USART6_CLK_ENABLE\s*\(\s*\)' 'USART6 clock is not enabled'
+Require-Match $msp 'GPIO_PIN_6\s*\|\s*GPIO_PIN_7[\s\S]*GPIO_AF8_USART6[\s\S]*HAL_GPIO_Init\s*\(\s*GPIOC' 'PC6 and PC7 are not configured for USART6'
+Require-Match $msp 'hdma_usart6_tx\.Instance\s*=\s*DMA2_Stream6' 'USART6 TX DMA stream is wrong'
+Require-Match $msp 'hdma_usart6_tx\.Init\.Channel\s*=\s*DMA_CHANNEL_5' 'USART6 TX DMA channel is wrong'
+Require-Match $msp 'hdma_usart6_tx\.Init\.Direction\s*=\s*DMA_MEMORY_TO_PERIPH' 'USART6 TX DMA direction is wrong'
+Require-Match $msp 'hdma_usart6_tx\.Init\.MemInc\s*=\s*DMA_MINC_ENABLE' 'USART6 TX DMA memory increment is disabled'
+Require-Match $msp 'hdma_usart6_tx\.Init\.Mode\s*=\s*DMA_NORMAL' 'USART6 TX DMA is not normal mode'
+Require-Match $msp '__HAL_LINKDMA\s*\(\s*uartHandle\s*,\s*hdmatx\s*,\s*hdma_usart6_tx\s*\)' 'USART6 TX DMA is not linked to huart6'
+Require-Match $msp 'HAL_NVIC_SetPriority\s*\(\s*USART6_IRQn\s*,\s*1\s*,\s*0\s*\)' 'USART6 priority is not 1'
+
+Require-Match $itHeader 'void\s+DMA2_Stream6_IRQHandler\s*\(\s*void\s*\)' 'DMA2 Stream6 IRQ prototype is missing'
+Require-Match $itHeader 'void\s+USART6_IRQHandler\s*\(\s*void\s*\)' 'USART6 IRQ prototype is missing'
+Require-Match $itSource 'DMA2_Stream6_IRQHandler\s*\(\s*void\s*\)[\s\S]*HAL_DMA_IRQHandler\s*\(\s*&hdma_usart6_tx\s*\)' 'DMA2 Stream6 does not dispatch to USART6 TX DMA'
+Require-Match $itSource 'USART6_IRQHandler\s*\(\s*void\s*\)[\s\S]*HAL_UART_IRQHandler\s*\(\s*&huart6\s*\)' 'USART6 does not dispatch to HAL UART'
+
+foreach ($name in @('CH1_data', 'CH2_data', 'digital_data')) {
+    Require-Match $functionHeader "$name\s*\[\s*CHANNEL_POINTS_PER_BLOCK\s*\]" "function.h missing $name processed buffer"
+    Require-Match $functionSource "$name\s*\[\s*CHANNEL_POINTS_PER_BLOCK\s*\]" "function.c missing $name processed buffer"
+}
+Require-Match $functionSource 'void\s+digital_dataprocess\s*\(\s*uint32_t\s+start_index\s*\)' 'digital processed waveform function is missing'
+Require-Match $functionSource 'CH1_data\s*\[\s*i\s*\][\s\S]*3300[\s\S]*4095' 'CH1 samples are not converted to millivolts'
+Require-Match $functionSource 'CH2_data\s*\[\s*i\s*\][\s\S]*3300[\s\S]*4095' 'CH2 samples are not converted to millivolts'
+
+Require-Match $uartHeader '#define\s+UART_SEND_INTERVAL\s+40' 'UART send interval is not 40 ms'
+Require-Match $uartHeader '#define\s+UART_TX_BUFFER_SIZE\s+260' 'UART TX buffer size is not 260'
+Require-Match $uartHeader '#define\s+UART_FRAME_HEADER_0\s+0xAA' 'first UART frame header byte is wrong'
+Require-Match $uartHeader '#define\s+UART_FRAME_HEADER_1\s+0x55' 'second UART frame header byte is wrong'
+foreach ($function in @('Send_uart_start', 'Send_uart_process', 'Send_uart_command_process', 'Send_uart_frame_build')) {
+    Require-Match $uartHeader "void\s+$function\s*\(" "send_uart.h missing $function"
+    Require-Match $uartSource "void\s+$function\s*\(" "send_uart.c missing $function"
+}
+
+Require-Match $uartSource "command\s*>=\s*'A'[\s\S]*command\s*<=\s*'E'" 'A-E channel command range is missing'
+Require-Match $uartSource 'channel_command_count\s*\[\s*channel\s*\]\s*\+\+' 'channel command counter is not incremented'
+Require-Match $uartSource 'channel_enable\s*\[\s*channel\s*\]\s*=\s*channel_command_count\s*\[\s*channel\s*\]\s*%\s*2' 'channel enable does not use counter parity'
+Require-Match $uartSource "command\s*==\s*'F'[\s\S]*set_scan_time\s*\(\s*SCAN_TIME_10MS\s*\)" 'F does not select 10 ms'
+Require-Match $uartSource "command\s*==\s*'G'[\s\S]*set_scan_time\s*\(\s*SCAN_TIME_5MS\s*\)" 'G does not select 5 ms'
+Require-Match $uartSource "command\s*==\s*'H'[\s\S]*set_scan_time\s*\(\s*SCAN_TIME_1MS\s*\)" 'H does not select 1 ms'
+Require-Match $uartSource 'HAL_UART_Receive_IT\s*\(\s*&huart6' 'one-byte interrupt reception is missing'
+Require-Match $uartSource 'HAL_UART_Transmit_DMA\s*\(\s*&huart6' 'DMA frame transmission is missing'
+Require-Match $uartSource 'HAL_UART_RxCpltCallback' 'UART RX completion callback is missing'
+Require-Match $uartSource 'HAL_UART_TxCpltCallback' 'UART TX completion callback is missing'
+Require-Match $uartSource 'if\s*\(\s*UART_tx_busy\s*!=\s*0\s*\)' 'UART DMA buffer busy guard is missing'
+Require-Match $uartSource 'HAL_UART_Transmit_DMA[\s\S]*==\s*HAL_OK' 'UART DMA success gate is missing'
+
+Reject-Match $uartSource 'ADC_buffer' 'UART module must not send raw ADC_buffer data'
+Reject-Match $uartSource 'HAL_UART_Transmit\s*\(' 'UART module contains blocking HAL_UART_Transmit'
+Reject-Match $uartSource 'printf\s*\(' 'UART module contains printf'
+Reject-Match ($uartHeader + $uartSource) 'CRC|crc|0x1021|0xFFFF' 'UART protocol still contains CRC implementation'
+Reject-Match ($uartHeader + $uartSource) 'UART_drop_count|UART_error_count|UART_invalid_command_count' 'UART diagnostic counters must be removed'
+Reject-Match $uartSource 'HAL_UART_ErrorCallback' 'UART error recovery callback must be removed'
+Reject-Match $uartSource 'HAL_UART_AbortTransmit|HAL_UART_AbortReceive' 'UART abort based recovery must be removed'
+Reject-Match $uartSource 'HAL_UART_Receive_IT[\s\S]{0,80}HAL_OK' 'UART receive return-value diagnostic branch must be removed'
+
+if ($failures.Count -ne 0) {
+    $failures | ForEach-Object { Write-Host "FAIL: $_" }
+    exit 1
+}
+
+Write-Host 'PASS: USART6 processed-data communication structure verified.'

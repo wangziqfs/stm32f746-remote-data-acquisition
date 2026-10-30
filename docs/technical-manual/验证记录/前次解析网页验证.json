@@ -1,0 +1,11 @@
+{
+  "realCSV": true,
+  "BMP480x272": true,
+  "measurements": true,
+  "zoom": true,
+  "channels": true,
+  "cursors": true,
+  "invalidFileRejected": true,
+  "mobileNoOverflow": true,
+  "exceptions": 0
+}

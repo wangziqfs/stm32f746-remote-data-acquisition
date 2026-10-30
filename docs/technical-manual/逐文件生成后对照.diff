@@ -1,0 +1,1449 @@
+--- CubeMX5.4-currentIOC/Core/Inc/stm32f7xx_hal_conf.h
++++ current/Core/Inc/stm32f7xx_hal_conf.h
+@@ -59,7 +59,7 @@
+ /* #define HAL_RNG_MODULE_ENABLED   */
+ /* #define HAL_RTC_MODULE_ENABLED   */
+ /* #define HAL_SAI_MODULE_ENABLED   */
+-/* #define HAL_SD_MODULE_ENABLED   */
++#define HAL_SD_MODULE_ENABLED /* 中文：板载CN3 SDMMC。 */
+ /* #define HAL_MMC_MODULE_ENABLED   */
+ /* #define HAL_SPDIFRX_MODULE_ENABLED   */
+ /* #define HAL_SPI_MODULE_ENABLED   */
+@@ -69,7 +69,7 @@
+ /* #define HAL_IRDA_MODULE_ENABLED   */
+ /* #define HAL_SMARTCARD_MODULE_ENABLED   */
+ /* #define HAL_WWDG_MODULE_ENABLED   */
+-/* #define HAL_PCD_MODULE_ENABLED   */
++#define HAL_PCD_MODULE_ENABLED /* 中文：CN13只读MSC设备。 */
+ /* #define HAL_HCD_MODULE_ENABLED   */
+ /* #define HAL_DFSDM_MODULE_ENABLED   */
+ /* #define HAL_DSI_MODULE_ENABLED   */
+
+--- CubeMX5.4-currentIOC/Core/Src/freertos.c
++++ current/Core/Src/freertos.c
+@@ -24,9 +24,10 @@
+ #include "main.h"
+ 
+ /* Private includes ----------------------------------------------------------*/
+-/* USER CODE BEGIN Includes */     
+-
+-/* USER CODE END Includes */
++/* USER CODE BEGIN Includes */
++/* 中文：堆/栈故障记录明确故障码，不使用空钩子继续运行。 */
++#include "display_board.h"
++  /* USER CODE END Includes */
+ 
+ /* Private typedef -----------------------------------------------------------*/
+ /* USER CODE BEGIN PTD */
+@@ -79,25 +80,17 @@
+ /* USER CODE BEGIN 4 */
+ __weak void vApplicationStackOverflowHook(xTaskHandle xTask, signed char *pcTaskName)
+ {
+-   /* Run time stack overflow checking is performed if
+-   configCHECK_FOR_STACK_OVERFLOW is defined to 1 or 2. This hook function is
+-   called if a stack overflow is detected. */
++  /* 中文：RTOS内存错误立即停止，保留故障码供调试器读取。 */
++  (void)xTask;(void)pcTaskName;
++  Display_Fatal(0x501);
+ }
+ /* USER CODE END 4 */
+ 
+ /* USER CODE BEGIN 5 */
+ __weak void vApplicationMallocFailedHook(void)
+ {
+-   /* vApplicationMallocFailedHook() will only be called if
+-   configUSE_MALLOC_FAILED_HOOK is set to 1 in FreeRTOSConfig.h. It is a hook
+-   function that will get called if a call to pvPortMalloc() fails.
+-   pvPortMalloc() is called internally by the kernel whenever a task, queue,
+-   timer or semaphore is created. It is also called by various parts of the
+-   demo application. If heap_1.c or heap_2.c are used, then the size of the
+-   heap available to pvPortMalloc() is defined by configTOTAL_HEAP_SIZE in
+-   FreeRTOSConfig.h, and the xPortGetFreeHeapSize() API function can be used
+-   to query the size of free heap space that remains (although it does not
+-   provide information on how the remaining heap might be fragmented). */
++  /* 中文：RTOS内存错误立即停止，保留故障码供调试器读取。 */
++  Display_Fatal(0x502);
+ }
+ /* USER CODE END 5 */
+ 
+
+--- CubeMX5.4-currentIOC/Core/Src/main.c
++++ current/Core/Src/main.c
+@@ -24,8 +24,10 @@
+ 
+ /* Private includes ----------------------------------------------------------*/
+ /* USER CODE BEGIN Includes */
+-
+-/* USER CODE END Includes */
++/* 中文：底层入口，与用户窗口布局解耦。 */
++#include "display_board.h"
++#include "display_backend.h"
++  /* USER CODE END Includes */
+ 
+ /* Private typedef -----------------------------------------------------------*/
+ /* USER CODE BEGIN PTD */
+@@ -100,24 +102,28 @@
+   SystemClock_Config();
+ 
+   /* USER CODE BEGIN SysInit */
+-
++  /* 中文：FMC访问外部SDRAM前设置MPU与缓存策略。 */
++  Display_BoardPrepare();
+   /* USER CODE END SysInit */
+ 
+   /* Initialize all configured peripherals */
++  /* 中文：DMA2时钟先于USART6的MSP初始化，重复恢复保持相同顺序。 */
+   MX_GPIO_Init();
+   MX_DMA_Init();
+   MX_CRC_Init();
+   MX_I2C3_Init();
+   MX_USART6_UART_Init();
+   /* USER CODE BEGIN 2 */
+-
++  /* 中文：本次GUI堆在SDRAM，必须完成上电与检查后才能GUI_Init。 */
++  GRAPHICS_HW_Init();
++  if(!Display_SdramCheck())Display_Fatal(0x101);
+   /* USER CODE END 2 */
+ 
+ /* Initialise the graphical hardware */
+-  GRAPHICS_HW_Init();
++
+ 
+   /* Initialise the graphical stack engine */
+-  GRAPHICS_Init();
++
+       
+   
+ 
+@@ -212,7 +218,7 @@
+   {
+     Error_Handler();
+   }
+-  PeriphClkInitStruct.PeriphClockSelection = RCC_PERIPHCLK_LTDC|RCC_PERIPHCLK_USART6
++  PeriphClkInitStruct.PeriphClockSelection = RCC_PERIPHCLK_SDMMC1|RCC_PERIPHCLK_LTDC|RCC_PERIPHCLK_CLK48|RCC_PERIPHCLK_USART6
+                               |RCC_PERIPHCLK_I2C3;
+   PeriphClkInitStruct.PLLSAI.PLLSAIN = 384;
+   PeriphClkInitStruct.PLLSAI.PLLSAIR = 5;
+@@ -220,6 +226,10 @@
+   PeriphClkInitStruct.PLLSAI.PLLSAIP = RCC_PLLSAIP_DIV8;
+   PeriphClkInitStruct.PLLSAIDivQ = 1;
+   PeriphClkInitStruct.PLLSAIDivR = RCC_PLLSAIDIVR_8;
++  /* 中文：与LCD共用PLLSAI，USB固定48MHz且不改变LCD的9.6MHz。 */
++  PeriphClkInitStruct.Clk48ClockSelection = RCC_CLK48SOURCE_PLLSAIP;
++  /* 中文：SDMMC1采用CLK48，不改变CPU、LCD和UART时钟。 */
++  PeriphClkInitStruct.Sdmmc1ClockSelection = RCC_SDMMC1CLKSOURCE_CLK48;
+   PeriphClkInitStruct.Usart6ClockSelection = RCC_USART6CLKSOURCE_PCLK2;
+   PeriphClkInitStruct.I2c3ClockSelection = RCC_I2C3CLKSOURCE_PCLK1;
+   if (HAL_RCCEx_PeriphCLKConfig(&PeriphClkInitStruct) != HAL_OK)
+@@ -351,7 +361,7 @@
+ 
+   /* DMA interrupt init */
+   /* DMA2_Stream1_IRQn interrupt configuration */
+-  HAL_NVIC_SetPriority(DMA2_Stream1_IRQn, 5, 0);
++  HAL_NVIC_SetPriority(DMA2_Stream1_IRQn, 6, 0); /* 中文：与USART6同级，接收游标不重入。 */
+   HAL_NVIC_EnableIRQ(DMA2_Stream1_IRQn);
+ 
+ }
+@@ -482,15 +492,16 @@
+ /* USER CODE END Header_StartDefaultTask */
+ void StartDefaultTask(void const * argument)
+ {
+-/* Graphic application */
++  /* 中文：OS版emWin使用RTOS同步对象，调度器启动后仅此任务初始化及调用GUI。 */
++  (void)argument;
++  /* 中文：先启动接收再初始化图形，避免GUI初始化期间发送板持续发包而串口尚无接收缓冲。 */
++  if(!Display_BackendInit())Display_Fatal(0x202);
++  GRAPHICS_Init();
+   GRAPHICS_MainTask();
+   /* USER CODE BEGIN 5 */
+-  /* Infinite loop */
+-  for(;;)
+-  {
+-    osDelay(1);
+-  }
+-  /* USER CODE END 5 */ 
++  /* 中文：图形主任务正常不返回，意外返回视为故障。 */
++  Display_Fatal(0x204);
++  /* USER CODE END 5 */
+ }
+ 
+ /**
+@@ -521,8 +532,8 @@
+ void Error_Handler(void)
+ {
+   /* USER CODE BEGIN Error_Handler_Debug */
+-  /* User can add his own implementation to report the HAL error return state */
+-
++  /* 中文：HAL失败后停止，避免继续访问未初始化的外部显存。 */
++  Display_Fatal(0x900);
+   /* USER CODE END Error_Handler_Debug */
+ }
+ 
+
+--- CubeMX5.4-currentIOC/Core/Src/stm32f7xx_hal_msp.c
++++ current/Core/Src/stm32f7xx_hal_msp.c
+@@ -228,7 +228,7 @@
+     hdma_usart6_rx.Init.PeriphDataAlignment = DMA_PDATAALIGN_BYTE;
+     hdma_usart6_rx.Init.MemDataAlignment = DMA_MDATAALIGN_BYTE;
+     hdma_usart6_rx.Init.Mode = DMA_CIRCULAR;
+-    hdma_usart6_rx.Init.Priority = DMA_PRIORITY_HIGH;
++    hdma_usart6_rx.Init.Priority = DMA_PRIORITY_HIGH; /* 中文：保证连续接收搬运优先级。 */
+     hdma_usart6_rx.Init.FIFOMode = DMA_FIFOMODE_DISABLE;
+     if (HAL_DMA_Init(&hdma_usart6_rx) != HAL_OK)
+     {
+@@ -238,7 +238,7 @@
+     __HAL_LINKDMA(huart,hdmarx,hdma_usart6_rx);
+ 
+     /* USART6 interrupt Init */
+-    HAL_NVIC_SetPriority(USART6_IRQn, 5, 0);
++    HAL_NVIC_SetPriority(USART6_IRQn, 6, 0); /* 中文：与接收DMA同级，避免回调相互抢占。 */
+     HAL_NVIC_EnableIRQ(USART6_IRQn);
+   /* USER CODE BEGIN USART6_MspInit 1 */
+ 
+
+--- CubeMX5.4-currentIOC/Core/Src/stm32f7xx_it.c
++++ current/Core/Src/stm32f7xx_it.c
+@@ -25,7 +25,9 @@
+ #include "task.h"
+ /* Private includes ----------------------------------------------------------*/
+ /* USER CODE BEGIN Includes */
+-/* USER CODE END Includes */
++/* 中文：旧HAL空闲中断适配，保留CubeMX生成的唯一向量。 */
++#include "scope_uart_legacy.h"
++  /* USER CODE END Includes */
+   
+ /* Private typedef -----------------------------------------------------------*/
+ /* USER CODE BEGIN TD */
+@@ -197,7 +199,8 @@
+ void USART6_IRQHandler(void)
+ {
+   /* USER CODE BEGIN USART6_IRQn 0 */
+-
++  /* 中文：清除IDLE并按实际NDTR收新字节，再交HAL处理错误。 */
++  ScopeUart_IdleIRQ();
+   /* USER CODE END USART6_IRQn 0 */
+   HAL_UART_IRQHandler(&huart6);
+   /* USER CODE BEGIN USART6_IRQn 1 */
+
+--- CubeMX5.4-currentIOC/EWARM/stm32f746xx_flash.icf
++++ current/EWARM/stm32f746xx_flash.icf
+@@ -7,7 +7,7 @@
+ define symbol __ICFEDIT_region_ROM_start__     = 0x08000000;
+ define symbol __ICFEDIT_region_ROM_end__       = 0x080FFFFF;
+ define symbol __ICFEDIT_region_RAM_start__     = 0x20000000;
+-define symbol __ICFEDIT_region_RAM_end__       = 0x2004FFFF;
++define symbol __ICFEDIT_region_RAM_end__       = 0x2003FFFF;
+ define symbol __ICFEDIT_region_ITCMRAM_start__ = 0x00000000;
+ define symbol __ICFEDIT_region_ITCMRAM_end__   = 0x00003FFF;
+ /*-Sizes-*/
+@@ -32,3 +32,12 @@
+ place in ROM_region   { readonly };
+ place in RAM_region   { readwrite,
+                         block CSTACK, block HEAP };
++
++/* Display DMA SRAM reservation */
++/* 中文：DMA不访问DTCM，保留8KiB专用SRAM并禁止启动时初始化旧缓冲。 */
++do not initialize { section .scope_dma };
++place at address mem:0x20040000 { section .scope_dma };
++
++/* 中文：SD的DMA专用SRAM紧接UART区，不占DTCM及显存。 */
++do not initialize { section .sd_dma };
++place at address mem:0x20042000 { section .sd_dma };
+
+--- CubeMX5.4-currentIOC/EWARM/xiansd.ewp
++++ current/EWARM/xiansd.ewp
+@@ -1,4 +1,4 @@
+-<?xml version="1.0" encoding="UTF-8"?>
++<?xml version='1.0' encoding='UTF-8'?>
+ <project>
+   <fileVersion>3</fileVersion>
+   <configuration>
+@@ -11,7 +11,7 @@
+       <name>General</name>
+       <archiveVersion>3</archiveVersion>
+       <data>
+-        <version>29</version>
++        <version>31</version>
+         <wantNonLocal>1</wantNonLocal>
+         <debug>1</debug>
+         <option>
+@@ -32,11 +32,11 @@
+         </option>
+         <option>
+           <name>Input description</name>
+-          <state>No specifier n, no float nor long long, no scan set, no assignment suppressing, with multibyte support.</state>
++          <state>Full formatting, with multibyte support.</state>
+         </option>
+         <option>
+           <name>Output description</name>
+-          <state>No specifier a, A, no specifier n, no float nor long long, with multibyte support.</state>
++          <state>Full formatting, with multibyte support.</state>
+         </option>
+         <option>
+           <name>GOutputBinary</name>
+@@ -66,7 +66,7 @@
+         </option>
+         <option>
+           <name>OGLastSavedByProductVersion</name>
+-          <state>8.20.1.14181</state>
++          <state>8.32.1.18618</state>
+         </option>
+         <option>
+           <name>GeneralEnableMisra</name>
+@@ -78,7 +78,7 @@
+         </option>
+         <option>
+           <name>OGChipSelectEditMenu</name>
+-          <state>null	ST null</state>
++          <state>STM32F746NG	ST STM32F746NG</state>
+         </option>
+         <option>
+           <name>GenLowLevelInterface</name>
+@@ -112,12 +112,12 @@
+         </option>
+         <option>
+           <name>RTConfigPath2</name>
+-          <state>$TOOLKIT_DIR$\INC\c\DLib_Config_Full.h</state>
++          <state>$TOOLKIT_DIR$\inc\c\DLib_Config_Full.h</state>
+         </option>
+         <option>
+           <name>GBECoreSlave</name>
+           <version>26</version>
+-          <state></state>
++          <state>41</state>
+         </option>
+         <option>
+           <name>OGUseCmsis</name>
+@@ -134,16 +134,16 @@
+         <option>
+           <name>CoreVariant</name>
+           <version>26</version>
+-          <state>39</state>
++          <state>41</state>
+         </option>
+         <option>
+           <name>GFPUDeviceSlave</name>
+-          <state></state>
++          <state>STM32F746NG	ST STM32F746NG</state>
+         </option>
+         <option>
+           <name>FPU2</name>
+           <version>0</version>
+-          <state>4</state>
++          <state>6</state>
+         </option>
+         <option>
+           <name>NrRegs</name>
+@@ -157,7 +157,7 @@
+         <option>
+           <name>GFPUCoreSlave2</name>
+           <version>26</version>
+-          <state>39</state>
++          <state>41</state>
+         </option>
+         <option>
+           <name>OGCMSISPackSelectDevice</name>
+@@ -190,14 +190,23 @@
+         </option>
+         <option>
+           <name>GenLocaleTags</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>GenLocaleDisplayOnly</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>DSPExtension</name>
++          <state>1</state>
++        </option>
++        <option>
++          <name>TrustZone</name>
++          <state>0</state>
++        </option>
++        <option>
++          <name>TrustZoneModes</name>
++          <version>0</version>
+           <state>1</state>
+         </option>
+       </data>
+@@ -206,7 +215,7 @@
+       <name>ICCARM</name>
+       <archiveVersion>2</archiveVersion>
+       <data>
+-        <version>34</version>
++        <version>35</version>
+         <wantNonLocal>1</wantNonLocal>
+         <debug>1</debug>
+         <option>
+@@ -217,7 +226,6 @@
+           <name>CCDefines</name>
+           <state>USE_HAL_DRIVER</state>
+           <state>STM32F746xx</state>
+-          <state></state>
+         </option>
+         <option>
+           <name>CCPreprocFile</name>
+@@ -257,19 +265,19 @@
+         </option>
+         <option>
+           <name>CCDiagSuppress</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>CCDiagRemark</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>CCDiagWarning</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>CCDiagError</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>CCObjPrefix</name>
+@@ -298,7 +306,7 @@
+         </option>
+         <option>
+           <name>IExtraOptions</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>CCLangConformance</name>
+@@ -334,7 +342,7 @@
+         </option>
+         <option>
+           <name>PreInclude</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>CompilerMisraOverride</name>
+@@ -342,9 +350,9 @@
+         </option>
+         <option>
+           <name>CCIncludePath2</name>
+-          <state>$PROJ_DIR$/../C:/New Folder/ceju/tmp/display-manual-20261030/cubemx-reference/xiansd/Core/Inc</state>
+-          <state>$PROJ_DIR$/../C:/New Folder/ceju/tmp/display-manual-20261030/cubemx-reference/xiansd/STemWin/Target</state>
+-          <state>$PROJ_DIR$/../C:/New Folder/ceju/tmp/display-manual-20261030/cubemx-reference/xiansd/STemWin/App</state>
++          <state>$PROJ_DIR$/../Core/Inc</state>
++          <state>$PROJ_DIR$/../STemWin/Target</state>
++          <state>$PROJ_DIR$/../STemWin/App</state>
+           <state>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Inc</state>
+           <state>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy</state>
+           <state>$PROJ_DIR$/../Middlewares/Third_Party/FreeRTOS/Source/include</state>
+@@ -353,6 +361,12 @@
+           <state>$PROJ_DIR$/../Drivers/CMSIS/Device/ST/STM32F7xx/Include</state>
+           <state>$PROJ_DIR$/../Middlewares/ST/STemWin/inc</state>
+           <state>$PROJ_DIR$/../Drivers/CMSIS/Include</state>
++          <state>$PROJ_DIR$/../USB_DEVICE/App</state>
++          <state>$PROJ_DIR$/../USB_DEVICE/Target</state>
++          <state>$PROJ_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc</state>
++          <state>$PROJ_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc</state>
++          <state>$PROJ_DIR$/../FATFS/Target</state>
++          <state>$PROJ_DIR$/../Middlewares/Third_Party/FatFs/src</state>
+         </option>
+         <option>
+           <name>CCStdIncCheck</name>
+@@ -465,6 +479,10 @@
+         <option>
+           <name>IccRTTI2</name>
+           <state>0</state>
++        </option>
++        <option>
++          <name>OICompilerExtraOption</name>
++          <state>1</state>
+         </option>
+       </data>
+     </settings>
+@@ -502,15 +520,15 @@
+         </option>
+         <option>
+           <name>AWarnOne</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>AWarnRange1</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>AWarnRange2</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>ADebug</name>
+@@ -522,7 +540,7 @@
+         </option>
+         <option>
+           <name>ADefines</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>AList</name>
+@@ -622,7 +640,7 @@
+         </option>
+         <option>
+           <name>AExtraOptionsV2</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>AsmNoLiteralPool</name>
+@@ -664,29 +682,29 @@
+       <name>CUSTOM</name>
+       <archiveVersion>3</archiveVersion>
+       <data>
+-        <extensions></extensions>
+-        <cmdline></cmdline>
++        <extensions />
++        <cmdline />
+         <hasPrio>0</hasPrio>
+       </data>
+     </settings>
+     <settings>
+       <name>BICOMP</name>
+       <archiveVersion>0</archiveVersion>
+-      <data></data>
++      <data />
+     </settings>
+     <settings>
+       <name>BUILDACTION</name>
+       <archiveVersion>1</archiveVersion>
+       <data>
+-        <prebuild></prebuild>
+-        <postbuild></postbuild>
++        <prebuild />
++        <postbuild />
+       </data>
+     </settings>
+     <settings>
+       <name>ILINK</name>
+       <archiveVersion>0</archiveVersion>
+       <data>
+-        <version>20</version>
++        <version>22</version>
+         <wantNonLocal>1</wantNonLocal>
+         <debug>1</debug>
+         <option>
+@@ -711,31 +729,31 @@
+         </option>
+         <option>
+           <name>IlinkKeepSymbols</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>IlinkRawBinaryFile</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>IlinkRawBinarySymbol</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>IlinkRawBinarySegment</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>IlinkRawBinaryAlign</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>IlinkDefines</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>IlinkConfigDefines</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>IlinkMapFile</name>
+@@ -771,7 +789,7 @@
+         </option>
+         <option>
+           <name>IlinkIcfFileSlave</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>IlinkEnableRemarks</name>
+@@ -779,19 +797,19 @@
+         </option>
+         <option>
+           <name>IlinkSuppressDiags</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>IlinkTreatAsRem</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>IlinkTreatAsWarn</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>IlinkTreatAsErr</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>IlinkWarningsAreErrors</name>
+@@ -803,7 +821,7 @@
+         </option>
+         <option>
+           <name>IlinkExtraOptions</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>IlinkLowLevelInterfaceSlave</name>
+@@ -815,7 +833,7 @@
+         </option>
+         <option>
+           <name>IlinkAdditionalLibs</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>IlinkOverrideProgramEntryLabel</name>
+@@ -950,11 +968,11 @@
+         </option>
+         <option>
+           <name>IlinkStackControlFile</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>IlinkStackCallGraphFile</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>CrcAlgorithm</name>
+@@ -976,7 +994,7 @@
+         </option>
+         <option>
+           <name>IlinkIcfFile_AltDefault</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>IlinkEncInput</name>
+@@ -996,6 +1014,14 @@
+         </option>
+         <option>
+           <name>IlinkLocaleSelect</name>
++          <state>1</state>
++        </option>
++        <option>
++          <name>IlinkTrustzoneImportLibraryOut</name>
++          <state>###Unitialized###</state>
++        </option>
++        <option>
++          <name>OILinkExtraOption</name>
+           <state>1</state>
+         </option>
+       </data>
+@@ -1009,7 +1035,7 @@
+         <debug>1</debug>
+         <option>
+           <name>IarchiveInputs</name>
+-          <state></state>
++          <state />
+         </option>
+         <option>
+           <name>IarchiveOverride</name>
+@@ -1024,7 +1050,7 @@
+     <settings>
+       <name>BILINK</name>
+       <archiveVersion>0</archiveVersion>
+-      <data></data>
++      <data />
+     </settings>
+   </configuration>
+   <group>
+@@ -1032,7 +1058,7 @@
+     <group>
+       <name>EWARM</name>
+       <file>
+-        <name>$PROJ_DIR$/startup_stm32f746xx.s</name>
++        <name>$PROJ_DIR$\startup_stm32f746xx.s</name>
+       </file>
+     </group>
+     <group>
+@@ -1040,82 +1066,61 @@
+       <group>
+         <name>Core</name>
+         <file>
+-          <name>$PROJ_DIR$/../C:/New Folder/ceju/tmp/display-manual-20261030/cubemx-reference/xiansd/Core/Src/main.c</name>
++          <name>$PROJ_DIR$\..\Core\Src\main.c</name>
+         </file>
+         <file>
+-          <name>$PROJ_DIR$/../C:/New Folder/ceju/tmp/display-manual-20261030/cubemx-reference/xiansd/Core/Src/freertos.c</name>
++          <name>$PROJ_DIR$\..\Core\Src\freertos.c</name>
+         </file>
+         <file>
+-          <name>$PROJ_DIR$/../C:/New Folder/ceju/tmp/display-manual-20261030/cubemx-reference/xiansd/Core/Src/stm32f7xx_it.c</name>
++          <name>$PROJ_DIR$\..\Core\Src\stm32f7xx_it.c</name>
+         </file>
+         <file>
+-          <name>$PROJ_DIR$/../C:/New Folder/ceju/tmp/display-manual-20261030/cubemx-reference/xiansd/Core/Src/stm32f7xx_hal_msp.c</name>
++          <name>$PROJ_DIR$\..\Core\Src\stm32f7xx_hal_msp.c</name>
+         </file>
+         <file>
+-          <name>$PROJ_DIR$/../C:/New Folder/ceju/tmp/display-manual-20261030/cubemx-reference/xiansd/Core/Src/stm32f7xx_hal_timebase_tim.c</name>
++          <name>$PROJ_DIR$\..\Core\Src\stm32f7xx_hal_timebase_tim.c</name>
+         </file>
+       </group>
+       <group>
+-        <name>C:</name>
++        <name>FATFS</name>
+         <group>
+-          <name>New Folder</name>
+-          <group>
+-            <name>ceju</name>
+-            <group>
+-              <name>tmp</name>
+-              <group>
+-                <name>display-manual-20261030</name>
+-                <group>
+-                  <name>cubemx-reference</name>
+-                  <group>
+-                    <name>xiansd</name>
+-                    <group>
+-                      <name>STemWin</name>
+-                      <group>
+-                        <name>Target</name>
+-                        <file>
+-                          <name>$PROJ_DIR$/../C:/New Folder/ceju/tmp/display-manual-20261030/cubemx-reference/xiansd/STemWin/Target/GUIConf.c</name>
+-                        </file>
+-                        <file>
+-                          <name>$PROJ_DIR$/../C:/New Folder/ceju/tmp/display-manual-20261030/cubemx-reference/xiansd/STemWin/Target/HW_Init.c</name>
+-                        </file>
+-                        <file>
+-                          <name>$PROJ_DIR$/../C:/New Folder/ceju/tmp/display-manual-20261030/cubemx-reference/xiansd/STemWin/Target/STemwin_wrapper.c</name>
+-                        </file>
+-                      </group>
+-                      <group>
+-                        <name>App</name>
+-                        <file>
+-                          <name>$PROJ_DIR$/../C:/New Folder/ceju/tmp/display-manual-20261030/cubemx-reference/xiansd/STemWin/App/GUI_App.c</name>
+-                        </file>
+-                        <file>
+-                          <name>$PROJ_DIR$/../C:/New Folder/ceju/tmp/display-manual-20261030/cubemx-reference/xiansd/STemWin/App/WindowDLG.c</name>
+-                        </file>
+-                      </group>
+-                    </group>
+-                    <group>
+-                      <name>Core</name>
+-                      <file>
+-                        <name>$PROJ_DIR$/../C:/New Folder/ceju/tmp/display-manual-20261030/cubemx-reference/xiansd/Core/Src/main.c</name>
+-                      </file>
+-                      <file>
+-                        <name>$PROJ_DIR$/../C:/New Folder/ceju/tmp/display-manual-20261030/cubemx-reference/xiansd/Core/Src/freertos.c</name>
+-                      </file>
+-                      <file>
+-                        <name>$PROJ_DIR$/../C:/New Folder/ceju/tmp/display-manual-20261030/cubemx-reference/xiansd/Core/Src/stm32f7xx_it.c</name>
+-                      </file>
+-                      <file>
+-                        <name>$PROJ_DIR$/../C:/New Folder/ceju/tmp/display-manual-20261030/cubemx-reference/xiansd/Core/Src/stm32f7xx_hal_msp.c</name>
+-                      </file>
+-                      <file>
+-                        <name>$PROJ_DIR$/../C:/New Folder/ceju/tmp/display-manual-20261030/cubemx-reference/xiansd/Core/Src/stm32f7xx_hal_timebase_tim.c</name>
+-                      </file>
+-                    </group>
+-                  </group>
+-                </group>
+-              </group>
+-            </group>
+-          </group>
++          <name>App</name>
++        </group>
++        <group>
++          <name>Target</name>
++        </group>
++      </group>
++      <group>
++        <name>STemWin</name>
++        <group>
++          <name>App</name>
++          <file>
++            <name>$PROJ_DIR$\..\STemWin\App\GUI_App.c</name>
++          </file>
++          <file>
++            <name>$PROJ_DIR$\..\STemWin\App\WindowDLG.c</name>
++          </file>
++        </group>
++        <group>
++          <name>Target</name>
++          <file>
++            <name>$PROJ_DIR$\..\STemWin\Target\GUIConf.c</name>
++          </file>
++          <file>
++            <name>$PROJ_DIR$\..\STemWin\Target\HW_Init.c</name>
++          </file>
++          <file>
++            <name>$PROJ_DIR$\..\STemWin\Target\STemwin_wrapper.c</name>
++          </file>
++        </group>
++      </group>
++      <group>
++        <name>USB_HOST</name>
++        <group>
++          <name>App</name>
++        </group>
++        <group>
++          <name>Target</name>
+         </group>
+       </group>
+     </group>
+@@ -1123,137 +1128,286 @@
+   <group>
+     <name>Drivers</name>
+     <group>
+-      <name>STM32F7xx_HAL_Driver</name>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_ll_fmc.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc_ex.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_flash.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_flash_ex.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_gpio.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dma.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dma_ex.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr_ex.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cortex.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_i2c.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_i2c_ex.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_exti.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_sdram.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_ltdc.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_ltdc_ex.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dsi.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_crc.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_crc_ex.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim_ex.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_uart.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_uart_ex.c</name>
++      <name>CMSIS</name>
++      <file>
++        <name>$PROJ_DIR$\..\Core\Src\system_stm32f7xx.c</name>
+       </file>
+     </group>
+     <group>
+-      <name>CMSIS</name>
+-      <file>
+-        <name>$PROJ_DIR$/../Core/Src/system_stm32f7xx.c</name>
++      <name>STM32F7xx_HAL_Driver</name>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_dma2d.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_rcc.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_rcc_ex.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_flash.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_flash_ex.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_gpio.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_dma.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_dma_ex.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_pwr.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_pwr_ex.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_cortex.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_i2c.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_i2c_ex.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_exti.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_ll_fmc.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_sdram.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_ltdc.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_ltdc_ex.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_dsi.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_hcd.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_ll_usb.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_adc.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_adc_ex.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_crc.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_crc_ex.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_dcmi.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_dcmi_ex.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_eth.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_qspi.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_rtc.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_rtc_ex.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_sai.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_sai_ex.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_ll_sdmmc.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_sd.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_spdifrx.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_spi.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_spi_ex.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_tim.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_tim_ex.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_uart.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_uart_ex.c</name>
+       </file>
+     </group>
+   </group>
+   <group>
+     <name>Middlewares</name>
+     <group>
++      <name>FatFs</name>
++    </group>
++    <group>
+       <name>FreeRTOS</name>
+       <file>
+-        <name>$PROJ_DIR$/../Middlewares/Third_Party/FreeRTOS/Source/croutine.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Middlewares/Third_Party/FreeRTOS/Source/event_groups.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Middlewares/Third_Party/FreeRTOS/Source/list.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Middlewares/Third_Party/FreeRTOS/Source/queue.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Middlewares/Third_Party/FreeRTOS/Source/tasks.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Middlewares/Third_Party/FreeRTOS/Source/timers.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS/cmsis_os.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1/port.c</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1/portasm.s</name>
++        <name>$PROJ_DIR$\..\Middlewares\Third_Party\FreeRTOS\Source\croutine.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Middlewares\Third_Party\FreeRTOS\Source\event_groups.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Middlewares\Third_Party\FreeRTOS\Source\list.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Middlewares\Third_Party\FreeRTOS\Source\queue.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Middlewares\Third_Party\FreeRTOS\Source\stream_buffer.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Middlewares\Third_Party\FreeRTOS\Source\tasks.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Middlewares\Third_Party\FreeRTOS\Source\timers.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS\cmsis_os.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Middlewares\Third_Party\FreeRTOS\Source\portable\MemMang\heap_4.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Middlewares\Third_Party\FreeRTOS\Source\portable\IAR\ARM_CM7\r0p1\port.c</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Middlewares\Third_Party\FreeRTOS\Source\portable\IAR\ARM_CM7\r0p1\portasm.s</name>
+       </file>
+     </group>
+     <group>
+       <name>STemWin</name>
+       <file>
+-        <name>$PROJ_DIR$/../Middlewares/ST/STemWin/Lib/STemWin_CM7_OS_wc32_ot_ARGB.a</name>
+-      </file>
+-      <file>
+-        <name>$PROJ_DIR$/../Middlewares/ST/STemWin/OS/GUI_X_OS.c</name>
+-      </file>
++        <name>$PROJ_DIR$\..\Middlewares\ST\STemWin\Lib\STemWin_CM7_OS_wc32_ot_ARGB.a</name>
++      </file>
++      <file>
++        <name>$PROJ_DIR$\..\Middlewares\ST\STemWin\OS\GUI_X_OS.c</name>
++      </file>
++    </group>
++    <group>
++      <name>USB_Host_Library</name>
+     </group>
+   </group>
+-</project>
+-
++  <group>
++    <name>DisplayBackend</name>
++    <file>
++      <name>$PROJ_DIR$/../Core/Src/scope_core.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Core/Src/scope_uart_legacy.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Core/Src/display_backend.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Core/Src/display_board.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Core/Src/display_touch.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Core/Src/display_view.c</name>
++    </file>
++  </group>
++  <group>
++    <name>AdvancedFeatures</name>
++    <file>
++      <name>$PROJ_DIR$/../Core/Src/scope_measure.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Core/Src/scope_storage.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Core/Src/display_usb.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Core/Src/display_export.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../STemWin/App/MeasureDLG.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../USB_DEVICE/App/usbd_desc.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../USB_DEVICE/Target/usbd_conf.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Core/Src/display_sd.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Core/Src/scope_archive.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Middlewares/Third_Party/FatFs/src/ff.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_sd.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_ll_sdmmc.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_data.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_scsi.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pcd.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pcd_ex.c</name>
++    </file>
++    <file>
++      <name>$PROJ_DIR$/../Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_ll_usb.c</name>
++    </file>
++  </group>
++</project>
+--- CubeMX5.4-currentIOC/Middlewares/ST/STemWin/OS/GUI_X_OS.c
++++ current/Middlewares/ST/STemWin/OS/GUI_X_OS.c
+@@ -163,7 +163,8 @@
+ 
+ void GUI_X_SignalEvent (void) 
+ {
+-  osMutexRelease(osSemaphore);
++  /* 中文：这是事件信号量，必须使用信号量释放接口；互斥锁接口不能从换屏中断唤醒GUI。 */
++  osSemaphoreRelease(osSemaphore);
+ }
+ 
+ /*********************************************************************
+
+--- CubeMX5.4-currentIOC/STemWin/App/GUI_App.c
++++ current/STemWin/App/GUI_App.c
+@@ -2,7 +2,7 @@
+   ******************************************************************************
+   * @file    GUI_App.c
+   * @author  MCD Application Team
+-  * @brief   Simple demo drawing "Hello world"  
++  * @brief   中文：用户两图界面与真实协议后台调度  
+   ******************************************************************************
+   * @attention
+   *
+@@ -42,31 +42,42 @@
+   *
+   ******************************************************************************
+   */
++/* 中文：用户页面与底层的接合入口，页面控件仍由用户在GUIBuilder编辑。 */
+ #include "GUI_App.h"
+ #include "GUI.h"
+-
+ #include "DIALOG.h"
+-extern  WM_HWIN CreateWindow(void);  
+-  
+-
+-void GRAPHICS_MainTask(void) {
+-
+-  /* 2- Create a Window using GUIBuilder */
+-  CreateWindow();
+- 
+-/* USER CODE BEGIN GRAPHICS_MainTask */
+- /* User can implement his graphic application here */
+-  /* Hello Word example */
+-    GUI_Clear();
+-    GUI_SetColor(GUI_WHITE);
+-    GUI_SetFont(&GUI_Font32_1);
+-    GUI_DispStringAt("Hello world!", (LCD_GetXSize()-150)/2, (LCD_GetYSize()-20)/2);
+-   
+-/* USER CODE END GRAPHICS_MainTask */
+-  while(1)
+-{
+-      GUI_Delay(100);
++#include "display_backend.h"
++#include "display_board.h"
++#include "cmsis_os.h"
++/* 中文：保存区独立于两块显存与GUI堆，使用8MiB SDRAM内的空闲区域。 */
++#include "display_export.h"
++#include "main.h"
++extern volatile uint32_t display_presented_frames;
++extern int Display_FrameReady(void);
++extern WM_HWIN CreateWindow(void);
++void GRAPHICS_MainTask(void){
++  /* 中文：接收已在默认任务启动；此处仅创建用户保留的窗口，不生成演示样本。 */
++  Display_TouchInit();
++  if(!CreateWindow())Display_Fatal(0x302);
++  Display_ExportInit((uint8_t*)0xC0200000u,(uint16_t*)0xC0180000u);
++  display_stage=3;
++  for(;;){
++    uint8_t saving;
++    Display_BackendPoll();
++    Display_TouchPoll();
++    GUI_Exec();
++    /* 中文：GUI完整执行后等行中断确认前台，再保存；导出状态机不会停止UART后台。 */
++    saving=display_save_state;
++    {
++      uint32_t front,presented,key;int settled;const uint16_t *pixels;
++      /* 中文：三个状态须原子读取，防止行中断刚好交换后，旧地址配上新计数导致图数错帧。 */
++      key=__get_PRIMASK();__disable_irq();
++      front=LTDC_Layer1->CFBAR;presented=display_presented_frames;settled=Display_FrameReady();
++      __set_PRIMASK(key);
++      pixels=(front==0xC0000000u||front==0xC003FC00u)?(const uint16_t*)front:NULL;
++      Display_ExportPoll(pixels,presented,settled,HAL_GetTick());
++    }
++    if(saving&&!display_save_state)Display_OnModel(Display_GetModel(),HAL_GetTick());
++    osDelay(1);
++  }
+ }
+-}
+-
+-/*************************** End of file ****************************/
+
+--- CubeMX5.4-currentIOC/STemWin/Target/GUIConf.c
++++ current/STemWin/Target/GUIConf.c
+@@ -55,7 +55,7 @@
+ //
+ // Define the available number of bytes available for the GUI
+ //
+-#define GUI_NUMBYTES  (1024) *  512   // x KByte
++#define GUI_NUMBYTES (512u * 1024u) /* 中文：512KiB，实际来自外部SDRAM。 */
+ 
+ /*********************************************************************
+ *
+@@ -65,7 +65,7 @@
+ */
+ 
+ /* 32 bit aligned memory area */
+-static U32 extMem[GUI_NUMBYTES / 4];
++/* 中文：不用内部静态数组；外部GUI堆与显存分开，避免片内RAM溢出。 */
+ 
+ /*********************************************************************
+ *
+@@ -84,7 +84,7 @@
+ void GUI_X_Config(void)
+ {
+ 
+-  GUI_ALLOC_AssignMemory(extMem, GUI_NUMBYTES);
++  GUI_ALLOC_AssignMemory((void *)0xC0100000u, GUI_NUMBYTES);
+ 
+ }
+ 
+
+--- CubeMX5.4-currentIOC/STemWin/Target/HW_Init.c
++++ current/STemWin/Target/HW_Init.c
+@@ -58,7 +58,7 @@
+ 
+ SDRAM_HandleTypeDef hsdram1;
+ 
+-#define REFRESH_COUNT        1656
++#define REFRESH_COUNT 0x0603u /* 中文：100MHz SDRAM时钟的已实测刷新计数1539。 */
+ 
+ #define SDRAM_TIMEOUT                            ((uint32_t)0xFFFF)
+ #define SDRAM_MODEREG_BURST_LENGTH_1             ((uint16_t)0x0000)
+
+--- CubeMX5.4-currentIOC/STemWin/Target/STemwin_wrapper.c
++++ current/STemWin/Target/STemwin_wrapper.c
+@@ -45,6 +45,8 @@
+ 
+ /* Includes ------------------------------------------------------------------*/
+ #include "STemwin_wrapper.h"
++/* 中文：图形初始化失败进入统一故障入口。 */
++#include "display_board.h"
+ #include "GUI_Private.h"
+ #include "WM.h"
+ 
+@@ -67,7 +69,7 @@
+ #define XSIZE_PHYS      480
+ #define YSIZE_PHYS      272   
+ 
+-#define NUM_BUFFERS         1   /* Number of multiple buffers to be used */
++#define NUM_BUFFERS 2 /* 中文：原生emWin双缓冲，空白期统一换屏。 */
+ #define NUM_VSCREENS        1  /* Number of virtual screens to be used */
+ 
+ #define COLOR_CONVERSION_0      GUICC_M565
+@@ -76,6 +78,8 @@
+ #define LCD_LAYER0_FRAME_BUFFER        ((uint32_t)0xc0000000) /* LTDC Layer 0 frame buffer */
+ 
+ extern LTDC_HandleTypeDef    hltdc;
++/* 中文：记录LTDC真实完成的换屏次数，便于观察刷新是否持续。 */
++volatile uint32_t display_presented_frames;
+ static          LCD_LayerPropTypedef          layer_prop[GUI_NUM_LAYERS];
+ volatile char   TransferInProgress  = 0;
+ 
+@@ -98,7 +102,8 @@
+   *                the configuration information for the specified LTDC.
+   * @retval None
+   */
+-void HAL_LTDC_LineEvenCallback(LTDC_HandleTypeDef *hltdc) 
++/* 中文：修正模板回调拼写，与HAL真实LineEvent接口对应。 */
++void HAL_LTDC_LineEventCallback(LTDC_HandleTypeDef *hltdc) 
+ {
+   U32 Addr;
+   U32 layer;
+@@ -118,6 +123,8 @@
+       /* Notify STemWin that buffer is used */
+       GUI_MULTIBUF_ConfirmEx(layer, layer_prop[layer].pending_buffer);
+ 
++      /* 中文：仅在真实切换显存后增加刷新诊断计数。 */
++      display_presented_frames++;
+       /* Clear pending buffer flag of layer */
+       layer_prop[layer].pending_buffer = -1;
+     }
+@@ -181,6 +188,9 @@
+   {
+     layer_prop[i].pColorConvAPI = (LCD_API_COLOR_CONV *)apColorConvAPI[i];
+ 
++    /* 中文：记录真实尺寸供后续缓冲地址计算，避免依赖尚未收到的SETSIZE命令。 */
++    layer_prop[i].xSize = XSIZE_PHYS;
++    layer_prop[i].ySize = YSIZE_PHYS;
+     layer_prop[i].pending_buffer = -1;
+ 
+     /* Remember color depth for further operations */
+@@ -210,6 +220,11 @@
+     
+   switch (Cmd) 
+   {
++  /* 中文：FMC/LTDC已由GRAPHICS_HW_Init完成，不重复重置硬件。 */
++  case LCD_X_INITCONTROLLER:
++    /* 中文：启动第一条行事件，后续回调负责续约；不启动则双缓冲永远等不到确认。 */
++    if(HAL_LTDC_ProgramLineEvent(&hltdc,0)!=HAL_OK)r=-1;
++    break;
+ 
+   case LCD_X_SETORG: 
+     addr = layer_prop[LayerIndex].address + ((LCD_X_SETORG_INFO *)pData)->yPos * layer_prop[LayerIndex].xSize * layer_prop[LayerIndex].BytesPerPixel;
+@@ -299,10 +314,11 @@
+ void GRAPHICS_Init(void)
+ {
+   /* Initialize the GUI */
+-  GUI_Init();
++  /* 中文：GUI初始化在唯一RTOS任务中执行；失败不能继续创建窗口。 */
++  if(GUI_Init()!=0)Display_Fatal(0x301);
+ 
+ /* Enable the multi-buffering functionality */
+-  // WM_MULTIBUF_Enable(1);
++  WM_MULTIBUF_Enable(1); /* 中文：所有窗口共同使用原生双缓冲，不混用旧画布呈现器。 */
+ 
+   /* Activate the use of memory device feature */
+      /* USER CODE BEGIN WM_SetCreateFlags */
+@@ -311,3 +327,6 @@
+ }
+ 
+ /************************ (C) COPYRIGHT STMicroelectronics *****END OF FILE****/
++
++/* 中文：导出截图等待原生缓冲交换完成，避免图像与冻结帧不一致。 */
++int Display_FrameReady(void){return layer_prop[0].pending_buffer<0;}

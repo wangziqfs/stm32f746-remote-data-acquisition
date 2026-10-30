@@ -1,0 +1,20 @@
+# Generated build files and local debugger/cache state
+**/__pycache__/
+**/.codex_tmp/
+**/backups/
+**/Debug/
+**/Release/
+**/Obj/
+**/List/
+**/MXTmpFiles/
+**/.settings/
+**/.mxproject
+*.pyc
+*.o
+*.tmp
+*.dep
+*.jlink
+*.exe
+**/tests/*.exe
+**/tests/*.img
+**/tests/*.bin

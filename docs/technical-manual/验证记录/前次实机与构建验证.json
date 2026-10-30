@@ -1,0 +1,17 @@
+{
+  "latest_saved_id": 8,
+  "actual_SD_save_and_readback": true,
+  "reboot_rediscovered_id": 8,
+  "SD_error": 0,
+  "uart_errors": 0,
+  "card_MBR_unchanged": true,
+  "other_root_count": 5,
+  "other_root_hash": 1758520058,
+  "live_hex_equals_tested_hex": true,
+  "actual_flash_equals_live_hex": true,
+  "verified_flash_bytes": 177996,
+  "host_C_suites": 14,
+  "IAR_errors": 0,
+  "IAR_warnings": 0,
+  "usb_pc_tested": false
+}

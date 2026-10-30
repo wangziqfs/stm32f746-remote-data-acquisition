@@ -1,0 +1,48 @@
+SCRIPT verify_debug_lcd.ps1
+PASS: removable LCD waveform display structure verified.
+EXIT 0
+SCRIPT verify_digital_sampling.ps1
+FAIL: main does not clear pending TIM2 update before interrupt startup
+FAIL: TIM2 is not initially started with interrupts
+FAIL: function.h missing digital_process
+EXIT 1
+SCRIPT verify_microphone_sampling.ps1
+FAIL: IOC missing PF10 ADC input
+FAIL: IOC missing ADC3_IN8 mapping
+FAIL: main does not start ADC3 DMA with the shared interleaved buffer
+FAIL: common channel block size is missing
+FAIL: per-channel buffer size is missing
+FAIL: microphone CH2_process declaration is missing
+FAIL: CH1 does not read the interleaved rank 1 samples
+FAIL: CH2 does not read the interleaved rank 2 samples
+FAIL: ADC error callback must not be added
+FAIL: PWM_process must not reject the caller supplied frequency
+EXIT 1
+SCRIPT verify_uart_communication.ps1
+FAIL: IOC USART6 TX is not DMA channel 5
+FAIL: DMA2 Stream6 priority is not 1
+FAIL: PC6 and PC7 are not configured for USART6
+FAIL: USART6 TX DMA is not linked to huart6
+FAIL: USART6 priority is not 1
+FAIL: function.h missing CH1_data processed buffer
+FAIL: function.c missing CH1_data processed buffer
+FAIL: function.h missing CH2_data processed buffer
+FAIL: function.c missing CH2_data processed buffer
+FAIL: function.h missing digital_data processed buffer
+FAIL: function.c missing digital_data processed buffer
+FAIL: UART send interval is not 40 ms
+FAIL: UART TX buffer size is not 260
+FAIL: send_uart.h missing Send_uart_command_process
+FAIL: send_uart.c missing Send_uart_command_process
+FAIL: A-E channel command range is missing
+FAIL: channel command counter is not incremented
+FAIL: channel enable does not use counter parity
+FAIL: F does not select 10 ms
+FAIL: G does not select 5 ms
+FAIL: H does not select 1 ms
+FAIL: UART DMA buffer busy guard is missing
+FAIL: UART DMA success gate is missing
+FAIL: UART error recovery callback must be removed
+FAIL: UART abort based recovery must be removed
+FAIL: UART receive return-value diagnostic branch must be removed
+EXIT 1

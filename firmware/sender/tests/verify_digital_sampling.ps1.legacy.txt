@@ -1,0 +1,57 @@
+$ErrorActionPreference = 'Stop'
+
+$root = Split-Path -Parent $PSScriptRoot
+$ioc = Get-Content -Raw -LiteralPath (Join-Path $root 'Data_send.ioc')
+$mainHeader = Get-Content -Raw -LiteralPath (Join-Path $root 'Core\Inc\main.h')
+$main = Get-Content -Raw -LiteralPath (Join-Path $root 'Core\Src\main.c')
+$functionHeader = Get-Content -Raw -LiteralPath (Join-Path $root 'Core\Inc\function.h')
+$functionSource = Get-Content -Raw -LiteralPath (Join-Path $root 'Core\Src\function.c')
+
+$failures = [System.Collections.Generic.List[string]]::new()
+
+function Require-Match {
+    param([string]$Text, [string]$Pattern, [string]$Message)
+    if ($Text -notmatch $Pattern) {
+        $failures.Add($Message)
+    }
+}
+
+foreach ($pin in @('PI3', 'PI2', 'PG7')) {
+    Require-Match $ioc "$pin\.Signal=GPIO_Input" "IOC missing $pin GPIO input"
+}
+
+Require-Match $mainHeader 'CH3_Pin\s+GPIO_PIN_3' 'main.h missing CH3 PI3 pin'
+Require-Match $mainHeader 'CH3_GPIO_Port\s+GPIOI' 'main.h missing CH3 GPIOI port'
+Require-Match $mainHeader 'CH4_Pin\s+GPIO_PIN_2' 'main.h missing CH4 PI2 pin'
+Require-Match $mainHeader 'CH4_GPIO_Port\s+GPIOI' 'main.h missing CH4 GPIOI port'
+Require-Match $mainHeader 'CH5_Pin\s+GPIO_PIN_7' 'main.h missing CH5 PG7 pin'
+Require-Match $mainHeader 'CH5_GPIO_Port\s+GPIOG' 'main.h missing CH5 GPIOG port'
+
+Require-Match $main '__HAL_RCC_GPIOI_CLK_ENABLE\s*\(\s*\)' 'GPIOI clock is not enabled'
+Require-Match $main '__HAL_RCC_GPIOG_CLK_ENABLE\s*\(\s*\)' 'GPIOG clock is not enabled'
+Require-Match $main 'GPIO_MODE_INPUT' 'digital pins are not initialized as inputs'
+Require-Match $main 'GPIO_NOPULL' 'digital pins do not use no-pull configuration'
+Require-Match $main '__HAL_TIM_CLEAR_FLAG\s*\(\s*&htim2\s*,\s*TIM_FLAG_UPDATE\s*\)' 'main does not clear pending TIM2 update before interrupt startup'
+Require-Match $main 'HAL_TIM_Base_Start_IT\s*\(\s*&htim2\s*\)' 'TIM2 is not initially started with interrupts'
+
+foreach ($channel in 3..5) {
+    Require-Match $functionHeader "CH$channel`_buffer\s*\[\s*CHANNEL_BUFFER_SIZE\s*\]" "function.h missing CH$channel buffer"
+    Require-Match $functionSource "CH$channel`_buffer\s*\[\s*CHANNEL_BUFFER_SIZE\s*\]" "function.c missing CH$channel buffer"
+}
+
+Require-Match $functionHeader 'void\s+digital_process\s*\(\s*void\s*\)' 'function.h missing digital_process'
+Require-Match $functionSource 'void\s+digital_process\s*\(\s*void\s*\)' 'function.c missing digital_process'
+Require-Match $functionSource 'HAL_GPIO_ReadPin\s*\(\s*CH3_GPIO_Port\s*,\s*CH3_Pin\s*\)' 'CH3 is not sampled'
+Require-Match $functionSource 'HAL_GPIO_ReadPin\s*\(\s*CH4_GPIO_Port\s*,\s*CH4_Pin\s*\)' 'CH4 is not sampled'
+Require-Match $functionSource 'HAL_GPIO_ReadPin\s*\(\s*CH5_GPIO_Port\s*,\s*CH5_Pin\s*\)' 'CH5 is not sampled'
+Require-Match $functionSource 'HAL_TIM_PeriodElapsedCallback\s*\(\s*TIM_HandleTypeDef\s*\*\s*htim\s*\)' 'TIM2 period callback is missing'
+Require-Match $functionSource 'HAL_TIM_Base_Stop_IT\s*\(\s*&htim2\s*\)' 'scan-time change does not stop TIM2 interrupt mode'
+Require-Match $functionSource '__HAL_TIM_CLEAR_FLAG\s*\(\s*&htim2\s*,\s*TIM_FLAG_UPDATE\s*\)' 'scan-time change does not clear the software update flag'
+Require-Match $functionSource 'HAL_TIM_Base_Start_IT\s*\(\s*&htim2\s*\)' 'scan-time change does not restart TIM2 interrupt mode'
+
+if ($failures.Count -ne 0) {
+    $failures | ForEach-Object { Write-Host "FAIL: $_" }
+    exit 1
+}
+
+Write-Host 'PASS: synchronized digital sampling structure verified.'

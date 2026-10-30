@@ -1,0 +1,14 @@
+RED baseline (real Core/Src/function.c + send_uart.c, HAL-only stubs):
+FAIL queue: RX interrupt must queue, not mutate channel/PWM
+FAIL scan: scan change must suppress old window until a complete fresh block
+FAIL coherent: analog/digital must come from same completed half
+FAIL ownership: unsafe/delayed callback must invalidate publication and resynchronize
+FAIL rx_error: RX error must abort/rearm in main
+FAIL tx_error: DMA error must release TX after abort
+FAIL tx_busy: failed DMA start must recover HAL ownership
+FAIL tx_timeout: lost completion must not stick TX forever
+FAIL rx_start: failed RX rearm must retry without duplicating command
+PASS all_masks
+PASS pwm
+FAIL overflow: overflow cannot execute ISR commands
+2/12 sender behavior cases passed

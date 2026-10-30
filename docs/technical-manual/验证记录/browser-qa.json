@@ -1,0 +1,66 @@
+{
+  "main": {
+    "chapters": 34,
+    "images": [
+      {
+        "src": "assets/02_两板通信与通道对应.png",
+        "ok": true
+      },
+      {
+        "src": "assets/01_PWM分接原理.png",
+        "ok": true
+      },
+      {
+        "src": "assets/实物引脚定位_第1步.png",
+        "ok": true
+      },
+      {
+        "src": "assets/实物引脚定位_第2步.png",
+        "ok": true
+      },
+      {
+        "src": "assets/实物引脚定位_第3步.png",
+        "ok": true
+      },
+      {
+        "src": "assets/实物引脚定位_第4步.png",
+        "ok": true
+      },
+      {
+        "src": "assets/architecture.svg",
+        "ok": true
+      },
+      {
+        "src": "assets/显示板真实画面.png",
+        "ok": true
+      },
+      {
+        "src": "assets/save-flow.svg",
+        "ok": true
+      },
+      {
+        "src": "assets/网页解析真实界面.png",
+        "ok": true
+      },
+      {
+        "src": "assets/memory.svg",
+        "ok": true
+      },
+      {
+        "src": "assets/CH2_200Hz真实采样曲线.png",
+        "ok": true
+      }
+    ],
+    "links": true,
+    "overflow": false,
+    "text": 29954,
+    "mobileNoOverflow": true
+  },
+  "appendix": {
+    "files": 102,
+    "lines": 15705,
+    "missing": 0,
+    "filter": true
+  },
+  "exceptions": 0
+}

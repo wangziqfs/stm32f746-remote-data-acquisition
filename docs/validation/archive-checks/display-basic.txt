@@ -1,0 +1,8 @@
+PASS touch: startup NACK retry, coordinates, error-hold and release
+PASS backend: fragmented frames, real feedback, one-byte commands, offline guard and recovery cancellation
+PASS legacy UART: NDTR, empty/duplicate HT/TC/IDLE, wrap, overflow, recovery, one-byte TX
+PASS: partner AA55, 32 masks x 3 scans, streaming and controls including one-shot I without frequency ACK
+PASS view: two real graphs, 5 colors, shared sample coordinates, digital lanes, feedback suppression, one-shot events, offline/all-off/reconnect
+PASS GUI OS: real event semaphore wakes without mutex misuse
+PASS restore tool: idempotent, DMA order, invalid IAR repair and user GUI files preserved
+All 8 C programs and restore integration checks passed

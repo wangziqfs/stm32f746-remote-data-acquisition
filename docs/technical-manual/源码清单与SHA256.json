@@ -1,0 +1,614 @@
+[
+  {
+    "path": "Core/Inc/FreeRTOSConfig.h",
+    "sha256": "38a15571c26dad9d8c2db9f62f684730bf5677257dd9fb1d17f4d587edc6eb14",
+    "lines": 135,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "Core/Inc/display_backend.h",
+    "sha256": "715e68890a7ea64df54699a0c102ce82bcde225175fef762fca8fbc0e0fb3042",
+    "lines": 14,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Inc/display_board.h",
+    "sha256": "58a7f0f078be6ac4c7c2c02dadbacb9456ca16e150b4c5a54ff0cb886b494d05",
+    "lines": 15,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Inc/display_details.h",
+    "sha256": "da5e5f14e30d7c72653e0b51189ae2bce12eff074d6ecc431548b08602533737",
+    "lines": 7,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Inc/display_export.h",
+    "sha256": "2a089d774573c395854f2fb992b42d8a3fc1bc443f658ec4de4eca7e1e25ee8d",
+    "lines": 13,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Inc/display_sd.h",
+    "sha256": "8122a209129dfa4f84d815ee15d9cb992f8caceaa90f2425e17d14d8cbf8fca6",
+    "lines": 16,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Inc/display_usb.h",
+    "sha256": "42ba1e3cb23e61640bfe58a0e63bd06469aca0c6670c8d45d5001a30f271f9f7",
+    "lines": 11,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Inc/display_view.h",
+    "sha256": "a6040df8208ab2b4d50ebf99c6cc61067beccc42cd2006697bc6559a7dba9c41",
+    "lines": 21,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Inc/main.h",
+    "sha256": "2aa44e20b5d46aa9953395aaa1f61e4b05f351937309bc1a65ac7fb620f397b3",
+    "lines": 260,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "Core/Inc/scope_archive.h",
+    "sha256": "ef16a9be92ced60038b6658b4c839c9bc1d44feb48563e8bb7e4cba7c103e52e",
+    "lines": 19,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Inc/scope_core.h",
+    "sha256": "357230180399465fb5aded4649870786d727170f053188fbe0ceb91d75a7c124",
+    "lines": 86,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Inc/scope_measure.h",
+    "sha256": "f4a01e8a01a628fd9b80ecf7a9547cdc61446f7862d487e38afdd5670c4c9f05",
+    "lines": 19,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Inc/scope_storage.h",
+    "sha256": "4b2736fa3c5a39a8a6f3a6ca1f7e7843366b12b23e5abf2027ea0937db098c0c",
+    "lines": 25,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Inc/scope_uart_legacy.h",
+    "sha256": "d28d7d6421ce8add8721d21d4a6b8a1e3402c9c2cb7a833c64905d53b5afd2f0",
+    "lines": 13,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Inc/stm32f7xx_hal_conf.h",
+    "sha256": "a14e5cb1ae06989b49ec535f93388d5e026fc4048f9b10d973dbe2eca2644720",
+    "lines": 442,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "Core/Inc/stm32f7xx_it.h",
+    "sha256": "f89734cfe166a5226d28eefac878a0519addff74d1893e8b12c913406aa57b2a",
+    "lines": 70,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "Core/Src/display_backend.c",
+    "sha256": "cd40ae5ff55324906ffb6e05c0d7d9e20c93b97d1de586a9ea1a238dccecaf22",
+    "lines": 49,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Src/display_board.c",
+    "sha256": "349c63478e35e2e7f76e3593d10a6effaed2a27da4bb3a2648c7de41d34bedd0",
+    "lines": 28,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Src/display_export.c",
+    "sha256": "b6dd83b06fcd50ab67ebe37c66a76c04943e37645dbf0d6a1baa5f07b1f7b0a9",
+    "lines": 44,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Src/display_sd.c",
+    "sha256": "cdd26130b4d9705514ccabb601bc787f6ace4e1c98b8f3c62434421cbaf40230",
+    "lines": 110,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Src/display_touch.c",
+    "sha256": "8ea9d56f2bc6d0ae57e8a956421e24f4589397b90e83c3a9df04d98215c98af7",
+    "lines": 31,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Src/display_usb.c",
+    "sha256": "22dfcda5da6862857724e2e32ed937d9a1b30dee237eab7625e637e05039bb0c",
+    "lines": 58,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Src/display_view.c",
+    "sha256": "75b39ac0fa31cbe59937d493b93aace4e172eea1577fdb776e06503414915d24",
+    "lines": 234,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Src/freertos.c",
+    "sha256": "2c7a0b6c131111e7d64aa77b44677e4645c05a34c3cf74c7884342cc84fda12e",
+    "lines": 115,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "Core/Src/main.c",
+    "sha256": "5009c2d462aad7db12c571f5c87eef468936be060af78c117818d8b56275e532",
+    "lines": 557,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "Core/Src/scope_archive.c",
+    "sha256": "2d1f747d0b18f7b200d7c0920b6c696034c759bc13755a81c95a6684a1695154",
+    "lines": 63,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Src/scope_core.c",
+    "sha256": "6c0c64a3d7077ee7e6bc821de9d0e1d5389aa8f8424fd543e1fed6eb88b03642",
+    "lines": 145,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Src/scope_measure.c",
+    "sha256": "50512739f654bf5b398c687c166fa09cd67374da97d09c5ab01f332d54cbef01",
+    "lines": 64,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Src/scope_storage.c",
+    "sha256": "eccc426993457a8c53a296ee6cef4056b45a3dd406880faf3e6cf0ca7c2bd00d",
+    "lines": 75,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Src/scope_uart_legacy.c",
+    "sha256": "bb9009b5585a3ce8c8f4b1ce70ecc4f4d86c339457426a4a2b9a7fa802ffdfa3",
+    "lines": 78,
+    "category": "新增业务代码"
+  },
+  {
+    "path": "Core/Src/stm32f7xx_hal_msp.c",
+    "sha256": "57b11dcb21141021f594518dc73cee7db0b02f39c02ed991129412bec4062c1e",
+    "lines": 288,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "Core/Src/stm32f7xx_hal_timebase_tim.c",
+    "sha256": "eff0ea432152392fef2967bac79401e3637210721d2d055c25789ce0795b493f",
+    "lines": 114,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "Core/Src/stm32f7xx_it.c",
+    "sha256": "ebc655cf6b9ddbb3d885c795295840a6c39be3a20582c8b8bafa50dca8ffe2ff",
+    "lines": 228,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "Core/Src/system_stm32f7xx.c",
+    "sha256": "07f7eaffa6fcd43b47352398584680f6f653729d3c662fdc2fa75f50866c96f3",
+    "lines": 278,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "EWARM/Project.eww",
+    "sha256": "fd92d81bafdaeca14090487d6f361fa16e1fb3d9da7cb56235d79de99e090c29",
+    "lines": 7,
+    "category": "配置/链接清单"
+  },
+  {
+    "path": "EWARM/stm32f746xx_ITCM_flash.icf",
+    "sha256": "3299e715475c09d77e7d6ab0488ffcb10dae38ff5ac60d6b4ae00c7abff42b76",
+    "lines": 35,
+    "category": "配置/链接清单"
+  },
+  {
+    "path": "EWARM/stm32f746xx_flash.icf",
+    "sha256": "170c3ee59026d90be74bd78dd1dc42c26c910d3f6fdb0677b3658e5fdb5c8a03",
+    "lines": 43,
+    "category": "配置/链接清单"
+  },
+  {
+    "path": "EWARM/stm32f746xx_sram.icf",
+    "sha256": "f08f3e372bf7ab9329bc8655474bc06ddf908e4e4b7d87c2dd0a6f6c9ac99959",
+    "lines": 34,
+    "category": "配置/链接清单"
+  },
+  {
+    "path": "EWARM/xiansd.ewp",
+    "sha256": "6b0104b0e9d54a38793968814584364eb458cbac62569e529feb4eb089d9aad2",
+    "lines": 1413,
+    "category": "配置/链接清单"
+  },
+  {
+    "path": "FATFS/App/fatfs.c",
+    "sha256": "7accb66ba276467b1263bc082efdae8c234f7b315833c91771e6d3f2ddf952d1",
+    "lines": 56,
+    "category": "导入并适配的端口/配置"
+  },
+  {
+    "path": "FATFS/App/fatfs.h",
+    "sha256": "19c4a8901222d1a2ad8dcb7a92c293c6dff47cd9b0b5fc086fcad8e5fbfa5f27",
+    "lines": 49,
+    "category": "导入并适配的端口/配置"
+  },
+  {
+    "path": "FATFS/Target/bsp_driver_sd.c",
+    "sha256": "7c8d27471660258dbd1817d06e5e5c36ae2207f41cca4a70bbb4f49ee7ba0d1d",
+    "lines": 303,
+    "category": "导入并适配的端口/配置"
+  },
+  {
+    "path": "FATFS/Target/bsp_driver_sd.h",
+    "sha256": "186b4c491b2da417b1252f4aa32d72f7d146d2f2e19168b1ce84b8a098a605f1",
+    "lines": 90,
+    "category": "导入并适配的端口/配置"
+  },
+  {
+    "path": "FATFS/Target/fatfs_platform.c",
+    "sha256": "28a9b2129b5bc27c25d4ee3c0a4a57d8e702e1fdfa353547607dd86ff66cc097",
+    "lines": 31,
+    "category": "导入并适配的端口/配置"
+  },
+  {
+    "path": "FATFS/Target/fatfs_platform.h",
+    "sha256": "a73fda4e1cd2efa2530bed237ba9ca732b96327bd8b209863831b3b1bc4dcafa",
+    "lines": 26,
+    "category": "导入并适配的端口/配置"
+  },
+  {
+    "path": "FATFS/Target/ffconf.h",
+    "sha256": "6bafd9dbe40f8e03e7a5e7db1aac38326f6998aaba3a138696c7ff19beaf72f3",
+    "lines": 273,
+    "category": "导入并适配的端口/配置"
+  },
+  {
+    "path": "FATFS/Target/sd_diskio.c",
+    "sha256": "9e7e071c35fb9b435398a88ca41bcf646bc8dba2ed4b62400a5125ea03c819ad",
+    "lines": 522,
+    "category": "导入并适配的端口/配置"
+  },
+  {
+    "path": "FATFS/Target/sd_diskio.h",
+    "sha256": "5b645b5870621e680842937df5a4ccb9e7a89d4e75c082f5c34ad619980bc761",
+    "lines": 45,
+    "category": "导入并适配的端口/配置"
+  },
+  {
+    "path": "Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c",
+    "sha256": "04fc842a804752b60bcab0558b4a9c0650195bd01ace3508abdf6ca2aeacde22",
+    "lines": 615,
+    "category": "厂商适配/补丁或实现参照"
+  },
+  {
+    "path": "Middlewares/ST/STemWin/OS/GUI_X_OS.c",
+    "sha256": "d73f3fcfa09b0be6137a68806528b2ded4ece7c7b5f448288750efee9e8b8199",
+    "lines": 188,
+    "category": "厂商适配/补丁或实现参照"
+  },
+  {
+    "path": "Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS/cmsis_os.c",
+    "sha256": "d42eb9080c54e8ec9b2cd5cb1d8ccc5a7b29fada172065ccbe019cbe09b7e366",
+    "lines": 1773,
+    "category": "厂商适配/补丁或实现参照"
+  },
+  {
+    "path": "STemWin/App/GUI_App.c",
+    "sha256": "d1b38f6e214c6c4fc564de533d7f74deb0268b23d54eb886b34ff8a20a4aabc3",
+    "lines": 83,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "STemWin/App/GUI_App.h",
+    "sha256": "cd470779c5eb109d9a67e9941198a56be73e100bcef9c6f33fa2dab1498ae3f4",
+    "lines": 55,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "STemWin/App/MeasureDLG.c",
+    "sha256": "69e2120a8b3f8a53591380c16cae05ad490372db8682ed4f355e848523fb0619",
+    "lines": 212,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "STemWin/App/WindowDLG.c",
+    "sha256": "76f1e72719518499dd3e1f38eb14bfc32ef810eb5ecaea72ee74b66b70a250e7",
+    "lines": 368,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "STemWin/Target/GUIConf.c",
+    "sha256": "0926f49bc1602503b73b3efc76230a91729c5cc5462151f002459d5991e63381",
+    "lines": 91,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "STemWin/Target/GUIConf.h",
+    "sha256": "a570eb7c09b63ccc9cf2edd9fc273dadf2e7eda99bf16546c82bf51770730329",
+    "lines": 94,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "STemWin/Target/HW_Init.c",
+    "sha256": "b0661f3c643f46404640cb2718efcbcdcf7e77666fcbaec72c7fc1e7ec9c33df",
+    "lines": 608,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "STemWin/Target/HW_Init.h",
+    "sha256": "f12b1c6b7772547aa017f2ee3f858a80949fcded26738322e90af917c8405391",
+    "lines": 62,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "STemWin/Target/STemwin_wrapper.c",
+    "sha256": "2fc63f353906547e8f5bc8e2368e6b5aa0ce402f8ecb6f2e9f0e78a8203c3bb0",
+    "lines": 332,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "STemWin/Target/STemwin_wrapper.h",
+    "sha256": "f01538663c9ae10d147f88ebe99bc0cb954a988e9cc416152958a3a265dbe934",
+    "lines": 70,
+    "category": "生成代码/生成后接合"
+  },
+  {
+    "path": "USB_DEVICE/App/usbd_desc.c",
+    "sha256": "a735107710cc91766fa72d445d66764f01fee7ebb1fb50ad49075eeba3eca8a2",
+    "lines": 303,
+    "category": "导入并适配的端口/配置"
+  },
+  {
+    "path": "USB_DEVICE/App/usbd_desc.h",
+    "sha256": "78e38db135d9921cf1304a8567f2437c7a36fb6917f5b17d4777d96b6112a0ea",
+    "lines": 67,
+    "category": "导入并适配的端口/配置"
+  },
+  {
+    "path": "USB_DEVICE/Target/usbd_conf.c",
+    "sha256": "903cdc629620f2674e9a18d62e62abe122c74877e322b74058a8e1e70f32cce2",
+    "lines": 589,
+    "category": "导入并适配的端口/配置"
+  },
+  {
+    "path": "USB_DEVICE/Target/usbd_conf.h",
+    "sha256": "0354776117a09284d17ee466c17734f58218bc909caadf1da3e5229f9bad901d",
+    "lines": 24,
+    "category": "导入并适配的端口/配置"
+  },
+  {
+    "path": "tests/os_stubs/GUI.h",
+    "sha256": "9e92af6e23784879e57c8e87ca8d8d41494afd1b07e74baa73157ed0a2167bc0",
+    "lines": 3,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/os_stubs/cmsis_os.h",
+    "sha256": "9ad0b7f0bb6709ff52e8da2e2ec6b263444aea837b56bc421167d4a0e689cd05",
+    "lines": 13,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/stubs/GUI.h",
+    "sha256": "0f0b6efa873f8b94373ca6edfc7c410e3500bdf2e593caaf081412c384a3c558",
+    "lines": 6,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/stubs/display_sd.h",
+    "sha256": "1c086d987a473df86e07032f70668d8ec0ee550c36e77a1f77b82b757ae43840",
+    "lines": 10,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/stubs/main.h",
+    "sha256": "d5e66f7ec53b730c9568e4f31c2ed07ed9791d165955e5541e61915335ae40ef",
+    "lines": 40,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/test_archive.c",
+    "sha256": "ad6cc866769f1c79fbdb8bf1223d88169de22e25aeb76ac23ec1a3d127cde29a",
+    "lines": 26,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/test_backend.c",
+    "sha256": "7d250b31db1d33d40edef3f7e20be0fc42bd830b8104bdd69ac82317dee03eb0",
+    "lines": 23,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/test_core.c",
+    "sha256": "e94330d4e1170388290e3548513badcb0c1f1af7323687e3883c5f1dd5a63a1b",
+    "lines": 116,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/test_emwin_controls.c",
+    "sha256": "abdfb91f8484c69f93e10b271db3bb8f82c664114e5246e8c5c36fea38596b8f",
+    "lines": 8,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/test_export.c",
+    "sha256": "632443da2c689e13de18e874ac4ade150660517f8e395677eab1326c68fa00ca",
+    "lines": 35,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/test_gui_os.c",
+    "sha256": "ee94a4df3d6c69521fcfaef05f4206761f5b1be755247419ab33171e5992233e",
+    "lines": 15,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/test_measure.c",
+    "sha256": "70759af471e289690aecdffb946c570123960b3842c4b167a49840601de09b7f",
+    "lines": 30,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/test_no_demo.c",
+    "sha256": "851398a70df6d57541fe030468c53d766b57c7900f87748f53a0507f01fb33a4",
+    "lines": 4,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/test_restore.py",
+    "sha256": "1b68feedd6203d6cde24ab0c400902960c7e31361a93814324f716df649e9606",
+    "lines": 49,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/test_storage.c",
+    "sha256": "b638fddf61ff7253f0c8e302d35c72b1c9d1e82ce1c17f853b04a295b2a7eff0",
+    "lines": 31,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/test_touch.c",
+    "sha256": "9de86247af4da3249741b8360687c549990bc34b1653e2048c48e7a821466cf8",
+    "lines": 13,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/test_uart_legacy.c",
+    "sha256": "73f086dd41ace5ecc763761f4175b69a071455603418db33cada587a8f7285a2",
+    "lines": 23,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/test_usb.c",
+    "sha256": "22159a955a4cde4613feecebcb6958a8b2de2825c5d4e9ab4b141c047ebbef17",
+    "lines": 34,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/test_usb_core.c",
+    "sha256": "8d1bb2ee730899d694284cb02d10f95df7bce078ad043ef3145b54d8ac76c0ca",
+    "lines": 35,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/test_view.c",
+    "sha256": "9921b0b608e3aed33f9b079b4fe35b01bed8c37b51abd4a27d2822016d4d907a",
+    "lines": 102,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/usb_core_stubs/usbd_conf.h",
+    "sha256": "09cab5b416aec8e55b1bc47d3bb5a7fdf6e8d877b94256e98457b54ffdd0a086",
+    "lines": 20,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/usb_stubs/usbd_core.h",
+    "sha256": "d5dc32112dcd5bc8e7f74d251e2bf28f2d95fcc8f037bb4865a526f297764684",
+    "lines": 14,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/usb_stubs/usbd_desc.h",
+    "sha256": "fbe0544fd972ee6b0fa4277ff04c2fb1897d4cf887136104ece07c62247e493c",
+    "lines": 3,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/usb_stubs/usbd_msc.h",
+    "sha256": "3ec75ea90aeebf3ce53fc50e13c824375c59b0ec6c2615cb7800def855febb95",
+    "lines": 6,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tests/view_stubs/DIALOG.h",
+    "sha256": "6fe4e7480fc366418f371d018cb1ee7360e366fcb5065d18006f6715511282f9",
+    "lines": 53,
+    "category": "测试/接口替身"
+  },
+  {
+    "path": "tools/iar_template.ewp",
+    "sha256": "53642bfb7b0f97c897400b59096a66a78f5e0ad442fa9b95bac22d4a1f11e1e3",
+    "lines": 1317,
+    "category": "恢复/构建工具"
+  },
+  {
+    "path": "tools/restore_display.py",
+    "sha256": "c1c437ef27c67164e25745c3b0f7df595fa3a5095f573cab8634b77cd962021b",
+    "lines": 234,
+    "category": "恢复/构建工具"
+  },
+  {
+    "path": "tools/run_advanced_tests.py",
+    "sha256": "8c28e525fefcf97af3a0f52c66df8d0c913f76807eb2efabaeb90acef0672ca8",
+    "lines": 27,
+    "category": "恢复/构建工具"
+  },
+  {
+    "path": "tools/run_tests.py",
+    "sha256": "f9bd686685544600aedefdd9bd375a3060de44903a3fcb1abbd130a739ca4b59",
+    "lines": 20,
+    "category": "恢复/构建工具"
+  },
+  {
+    "path": "tools/sd_ffconf.h",
+    "sha256": "6bafd9dbe40f8e03e7a5e7db1aac38326f6998aaba3a138696c7ff19beaf72f3",
+    "lines": 273,
+    "category": "恢复/构建工具"
+  },
+  {
+    "path": "tools/启动CubeMX5.4_UTF8.cmd",
+    "sha256": "13c9768ff004dc285d792138e67683eaeb1163faaae8e0e08ef21e350ee1f39f",
+    "lines": 3,
+    "category": "恢复/构建工具"
+  },
+  {
+    "path": "xiansd.ioc",
+    "sha256": "d3831509b48404a3193a801ae6f7edb96ac83f885856dc53fac771710dac8cce",
+    "lines": 815,
+    "category": "配置/链接清单"
+  },
+  {
+    "path": "离线波形解析器/app.js",
+    "sha256": "c4e9c3a4fa58f725720d218cbefccaf6ce4a47ed666815ebb4a94fc68ebf1e5a",
+    "lines": 37,
+    "category": "离线网页"
+  },
+  {
+    "path": "离线波形解析器/index.html",
+    "sha256": "6cdf1b12f0d5a9992e76ab55e491abfbb684699837679e323944eaed93a02886",
+    "lines": 20,
+    "category": "离线网页"
+  },
+  {
+    "path": "离线波形解析器/parser.js",
+    "sha256": "0cea6e63cfc17d45a182cb1c85c96b8d435997cc8c016cc924286a78aa119c45",
+    "lines": 41,
+    "category": "离线网页"
+  },
+  {
+    "path": "离线波形解析器/style.css",
+    "sha256": "991ec0da90e840ae45fe2221083259efec2398c623830b5b8cb3ec6ae89e0a86",
+    "lines": 3,
+    "category": "离线网页"
+  },
+  {
+    "path": "离线波形解析器/test-parser.cjs",
+    "sha256": "3d9819fa8f4eb9a18638133fc056a97ecfc7a4816fbb967728f36676c762c55c",
+    "lines": 17,
+    "category": "离线网页"
+  }
+]

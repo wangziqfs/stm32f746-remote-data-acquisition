@@ -1,0 +1,1 @@
+PASS viewer parser: real file, frequency/pulses, BOM, disabled/constant channels and malformed-file rejection

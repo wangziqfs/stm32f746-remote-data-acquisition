@@ -1,0 +1,34 @@
+{
+  "files_copied": 1675,
+  "bytes_copied": 275995777,
+  "all_copy_sha256_verified": true,
+  "file_over_100MiB": false,
+  "credential_pattern_scan": "no_matches",
+  "source_projects_modified": false,
+  "board_flashed": false,
+  "release_learning_zip": "C:\\New Folder\\ceju\\outputs\\显示端从零技术说明_完整学习包_20261030.zip",
+  "fresh_archive_checks": [
+    {
+      "check": "viewer",
+      "exit_code": 0,
+      "log": "viewer.log"
+    },
+    {
+      "check": "display-basic",
+      "exit_code": 0,
+      "log": "display-basic.log"
+    },
+    {
+      "check": "display-advanced",
+      "exit_code": 0,
+      "log": "display-advanced.log"
+    },
+    {
+      "check": "sender",
+      "exit_code": 0,
+      "log": "sender.log"
+    }
+  ],
+  "copies_unchanged_after_checks": true,
+  "excluded_generated_fixture": "firmware/display/tests/storage-test.img"
+}

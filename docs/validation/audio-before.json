@@ -1,0 +1,15 @@
+{
+  "display_stage": 3,
+  "display_fault": 0,
+  "scope_uart_errors": 97,
+  "display_touch_errors": 0,
+  "uwTick": 387250,
+  "display_presented_frames": 7709,
+  "timebase_us": 10000,
+  "mask": 2,
+  "period_us": 200,
+  "received": 7645,
+  "age_ms": 25,
+  "ch2_min_mv": 1279,
+  "ch2_max_mv": 1294
+}

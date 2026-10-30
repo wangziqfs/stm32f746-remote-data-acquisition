@@ -1,0 +1,6 @@
+PASS measure: Vpp, analog hysteresis, frequency, complete pulse widths, DC/noise/off/short window and all timebases
+PASS storage: FAT16, snapshot CSV, disabled columns, 24-bit BMP colors/row order, atomic readiness and sector bounds
+PASS USB: RAM/SD read-only storage, ownership, sector bounds, busy rejection, detach/restart, init failure and static allocation
+PASS export: real present barrier, frozen pixels, detach delay, duplicate guard, completed pair, SD commit and timeout recovery
+PASS real ST USB core: HAL failure propagation, unconfigured detach and exactly-once class cleanup
+PASS archive: actual FatFs, read-only scan, existing-file preservation, numbered pair/readback and write failure

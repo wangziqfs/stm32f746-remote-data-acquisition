@@ -1,0 +1,77 @@
+$ErrorActionPreference = 'Stop'
+
+$root = Split-Path -Parent $PSScriptRoot
+$ioc = Get-Content -Raw -LiteralPath (Join-Path $root 'Data_send.ioc')
+$main = Get-Content -Raw -LiteralPath (Join-Path $root 'Core\Src\main.c')
+$msp = Get-Content -Raw -LiteralPath (Join-Path $root 'Core\Src\stm32f7xx_hal_msp.c')
+$functionHeader = Get-Content -Raw -LiteralPath (Join-Path $root 'Core\Inc\function.h')
+$functionSource = Get-Content -Raw -LiteralPath (Join-Path $root 'Core\Src\function.c')
+
+$failures = [System.Collections.Generic.List[string]]::new()
+
+function Require-Match {
+    param([string]$Text, [string]$Pattern, [string]$Message)
+    if ($Text -notmatch $Pattern) {
+        $failures.Add($Message)
+    }
+}
+
+function Reject-Match {
+    param([string]$Text, [string]$Pattern, [string]$Message)
+    if ($Text -match $Pattern) {
+        $failures.Add($Message)
+    }
+}
+
+Require-Match $ioc 'PF10\.Signal=ADCx_IN8' 'IOC missing PF10 ADC input'
+Require-Match $ioc 'SH\.ADCx_IN8\.0=ADC3_IN8,IN8' 'IOC missing ADC3_IN8 mapping'
+Require-Match $ioc 'PA0/WKUP\.Signal=ADCx_IN0' 'IOC missing PA0 ADC input'
+Require-Match $ioc 'SH\.ADCx_IN0\.0=ADC3_IN0,IN0' 'IOC missing ADC3_IN0 mapping'
+Require-Match $ioc 'ADC3\.ScanConvMode=ADC_SCAN_ENABLE' 'IOC ADC3 scan mode is not enabled'
+Require-Match $ioc 'ADC3\.NbrOfConversion=2' 'IOC ADC3 sequence does not contain two conversions'
+Require-Match $ioc 'ADC3\.Channel-0\\#ChannelRegularConversion=ADC_CHANNEL_8' 'IOC CH1 rank 1 is not ADC3 channel 8'
+Require-Match $ioc 'ADC3\.Rank-0\\#ChannelRegularConversion=1' 'IOC ADC3 channel 8 rank is not 1'
+Require-Match $ioc 'ADC3\.Channel-1\\#ChannelRegularConversion=ADC_CHANNEL_0' 'IOC CH2 rank 2 is not ADC3 channel 0'
+Require-Match $ioc 'ADC3\.Rank-1\\#ChannelRegularConversion=2' 'IOC ADC3 channel 0 rank is not 2'
+Require-Match $ioc 'Dma\.ADC3\.0\.Mode=DMA_CIRCULAR' 'ADC3 DMA is not circular'
+
+Require-Match $main 'hadc3\.Init\.ScanConvMode\s*=\s*ADC_SCAN_ENABLE' 'main.c ADC3 scan mode is not enabled'
+Require-Match $main 'hadc3\.Init\.ContinuousConvMode\s*=\s*DISABLE' 'ADC3 must remain non-continuous'
+Require-Match $main 'hadc3\.Init\.NbrOfConversion\s*=\s*2' 'main.c ADC3 conversion count is not 2'
+Require-Match $main 'ADC_CHANNEL_8[\s\S]*ADC_REGULAR_RANK_1' 'CH1 ADC3 rank 1 is not channel 8'
+Require-Match $main 'ADC_CHANNEL_0[\s\S]*ADC_REGULAR_RANK_2' 'CH2 ADC3 rank 2 is not channel 0'
+Require-Match $main 'HAL_ADC_Start_DMA\s*\(\s*&hadc3\s*,\s*\(uint32_t \*\)ADC_buffer\s*,\s*ADC_BUFFER_SIZE\s*\)' 'main does not start ADC3 DMA with the shared interleaved buffer'
+Require-Match $main '__HAL_RCC_DAC_CLK_ENABLE\s*\(\s*\)' 'STM32F74x TIM2 TRGO to ADC errata workaround is missing'
+Require-Match $main 'PWM_process\s*\(\s*PWM_DEFAULT_FREQUENCY\s*\)' 'main does not start PWM through PWM_process'
+Require-Match $main 'CH1_process\s*\(\s*\)[\s\S]*CH2_process\s*\(\s*\)' 'main loop does not process both analog channels'
+
+Require-Match $msp '__HAL_RCC_GPIOF_CLK_ENABLE\s*\(\s*\)' 'GPIOF clock is not enabled for PF10'
+Require-Match $msp 'GPIO_PIN_10[\s\S]*GPIO_MODE_ANALOG[\s\S]*HAL_GPIO_Init\s*\(\s*GPIOF' 'PF10 is not initialized as an analog input'
+Require-Match $msp 'HAL_GPIO_DeInit\s*\(\s*GPIOF\s*,\s*GPIO_PIN_10\s*\)' 'PF10 is not deinitialized with ADC3'
+
+Require-Match $functionHeader '#define\s+ADC_CHANNEL_COUNT\s+2' 'ADC channel count is not 2'
+Require-Match $functionHeader '#define\s+CHANNEL_POINTS_PER_BLOCK\s+50' 'common channel block size is missing'
+Require-Match $functionHeader '#define\s+CHANNEL_BUFFER_SIZE\s+\(CHANNEL_POINTS_PER_BLOCK \* 2\)' 'per-channel buffer size is missing'
+Require-Match $functionHeader '#define\s+ADC_BUFFER_SIZE\s+\(CHANNEL_BUFFER_SIZE \* ADC_CHANNEL_COUNT\)' 'interleaved ADC buffer size is missing'
+Require-Match $functionHeader 'ADC_buffer\s*\[\s*ADC_BUFFER_SIZE\s*\]' 'shared ADC buffer declaration is missing'
+Require-Match $functionHeader 'void\s+CH2_process\s*\(\s*void\s*\)' 'microphone CH2_process declaration is missing'
+Require-Match $functionHeader 'void\s+CH2_dataprocess\s*\(\s*uint32_t\s+start_index\s*\)' 'microphone data processing declaration is missing'
+Require-Match $functionHeader 'void\s+PWM_process\s*\(\s*uint32_t\s+frequency\s*\)' 'PWM_process declaration is missing'
+
+Require-Match $functionSource 'ADC_buffer\s*\[\s*ADC_BUFFER_SIZE\s*\]' 'shared ADC buffer definition is missing'
+Require-Match $functionSource 'ADC_buffer\s*\[\s*\(sample_index \* ADC_CHANNEL_COUNT\)\s*\]' 'CH1 does not read the interleaved rank 1 samples'
+Require-Match $functionSource 'ADC_buffer\s*\[\s*\(sample_index \* ADC_CHANNEL_COUNT\) \+ 1\s*\]' 'CH2 does not read the interleaved rank 2 samples'
+Require-Match $functionSource 'void\s+CH2_process\s*\(\s*void\s*\)' 'microphone CH2_process definition is missing'
+Require-Match $functionSource 'void\s+CH2_dataprocess\s*\(\s*uint32_t\s+start_index\s*\)' 'microphone CH2_dataprocess definition is missing'
+Require-Match $functionSource 'void\s+PWM_process\s*\(\s*uint32_t\s+frequency\s*\)' 'PWM_process definition is missing'
+Reject-Match ($main + $functionSource) 'HAL_ADC_ErrorCallback' 'ADC error callback must not be added'
+Reject-Match ($functionHeader + $functionSource) 'CH[12]_overrun_count' 'ADC overrun diagnostic counters must be removed'
+Reject-Match ($functionHeader + $functionSource) 'PWM_MIN_FREQUENCY|PWM_MAX_FREQUENCY' 'PWM frequency guard constants must be removed'
+Reject-Match $functionSource 'frequency\s*<|frequency\s*>' 'PWM_process must not reject the caller supplied frequency'
+
+if ($failures.Count -ne 0) {
+    $failures | ForEach-Object { Write-Host "FAIL: $_" }
+    exit 1
+}
+
+Write-Host 'PASS: CH1 ADC3_IN8 and CH2 ADC3_IN0 synchronized sampling structure verified.'

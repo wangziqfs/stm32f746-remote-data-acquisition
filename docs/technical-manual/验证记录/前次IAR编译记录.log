@@ -1,0 +1,1268 @@
+
+     IAR Command Line Build Utility V8.2.1.5703
+     Copyright 2002-2018 IAR Systems AB.
+
+Changed project file will force a full rebuild: C:\New Folder\xiansd\EWARM\xiansd.ewp
+Building configuration: xiansd - xiansd
+Updating build tree...
+C:\New Folder\xiansd\EWARM\xiansd\Obj\display_export.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\display_usb.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\ff.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\MeasureDLG.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\scope_measure.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\scope_storage.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_pcd.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_pcd_ex.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\usbd_conf.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\usbd_core.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\usbd_ctlreq.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\usbd_desc.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\usbd_ioreq.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\usbd_msc.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\usbd_msc_bot.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\usbd_msc_data.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\usbd_msc_scsi.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\freertos.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\main.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_msp.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_timebase_tim.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_it.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\GUI_App.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\WindowDLG.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\GUIConf.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\HW_Init.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\STemwin_wrapper.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\display_backend.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\display_board.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\display_touch.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\display_view.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\scope_core.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\scope_uart_legacy.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\system_stm32f7xx.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_adc.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_adc_ex.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_cortex.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_crc.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_crc_ex.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_dcmi.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_dcmi_ex.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_dma.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_dma2d.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_dma_ex.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_dsi.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_eth.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_exti.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_flash.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_flash_ex.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_gpio.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_hcd.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_i2c.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_i2c_ex.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_ltdc.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_ltdc_ex.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_pwr.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_pwr_ex.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_qspi.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_rcc.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_rcc_ex.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_rtc.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_rtc_ex.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_sai.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_sai_ex.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_sd.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_sdram.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_spdifrx.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_spi.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_spi_ex.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_tim.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_tim_ex.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_uart.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_uart_ex.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_ll_fmc.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_ll_sdmmc.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_ll_usb.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\cmsis_os.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\croutine.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\event_groups.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\heap_4.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\list.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\port.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\queue.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\stream_buffer.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\tasks.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\timers.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\GUI_X_OS.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\startup_stm32f746xx.o
+C:\New Folder\xiansd\EWARM\xiansd\Obj\portasm.o
+C:\New Folder\xiansd\EWARM\xiansd\List\xiansd.map
+C:\New Folder\xiansd\EWARM\xiansd\Exe\xiansd.out
+C:\New Folder\xiansd\EWARM\xiansd\Exe\xiansd.hex
+
+93  file(s) deleted.
+Updating build tree...
+
+cmsis_os.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS\cmsis_os.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 1 978 bytes of CODE  memory
+    12 bytes of CONST memory
+
+Errors: none
+Warnings: none
+
+croutine.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\Third_Party\FreeRTOS\Source\croutine.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+display_backend.c 
+iccarm.exe C:\New Folder\xiansd\Core\Src\display_backend.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 316 bytes of CODE memory (+ 2 bytes shared)
+ 836 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+display_board.c 
+iccarm.exe C:\New Folder\xiansd\Core\Src\display_board.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 276 bytes of CODE  memory
+  36 bytes of CONST memory
+   4 bytes of DATA  memory
+
+Errors: none
+Warnings: none
+
+display_export.c 
+iccarm.exe C:\New Folder\xiansd\Core\Src\display_export.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 376 bytes of CODE memory
+ 304 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+display_sd.c 
+iccarm.exe C:\New Folder\xiansd\Core\Src\display_sd.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 1 338 bytes of CODE  memory
+    20 bytes of CONST memory
+ 6 636 bytes of DATA  memory
+
+Errors: none
+Warnings: none
+
+display_touch.c 
+iccarm.exe C:\New Folder\xiansd\Core\Src\display_touch.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 246 bytes of CODE memory
+  24 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+display_usb.c 
+iccarm.exe C:\New Folder\xiansd\Core\Src\display_usb.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+   508 bytes of CODE memory
+ 1 776 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+display_view.c 
+iccarm.exe C:\New Folder\xiansd\Core\Src\display_view.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 2 742 bytes of CODE  memory
+    89 bytes of CONST memory
+   384 bytes of DATA  memory
+
+Errors: none
+Warnings: none
+
+event_groups.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\Third_Party\FreeRTOS\Source\event_groups.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 796 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+ff.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\Third_Party\FatFs\src\ff.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 6 118 bytes of CODE  memory
+   128 bytes of CONST memory
+     8 bytes of DATA  memory
+
+Errors: none
+Warnings: none
+
+freertos.c 
+iccarm.exe C:\New Folder\xiansd\Core\Src\freertos.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+  20 bytes of CODE memory (+ 18 bytes shared)
+ 600 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+GUI_App.c 
+iccarm.exe C:\New Folder\xiansd\STemWin\App\GUI_App.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 164 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+GUI_X_OS.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\ST\STemWin\OS\GUI_X_OS.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 128 bytes of CODE memory
+   8 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+GUIConf.c 
+iccarm.exe C:\New Folder\xiansd\STemWin\Target\GUIConf.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 16 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+heap_4.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\Third_Party\FreeRTOS\Source\portable\MemMang\heap_4.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+    458 bytes of CODE memory
+ 32 792 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+HW_Init.c 
+iccarm.exe C:\New Folder\xiansd\STemWin\Target\HW_Init.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 1 066 bytes of CODE  memory
+    68 bytes of CONST memory
+   244 bytes of DATA  memory
+
+Errors: none
+Warnings: none
+
+list.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\Third_Party\FreeRTOS\Source\list.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 148 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+main.c 
+iccarm.exe C:\New Folder\xiansd\Core\Src\main.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 1 152 bytes of CODE  memory
+   232 bytes of CONST memory
+   340 bytes of DATA  memory
+
+Errors: none
+Warnings: none
+
+MeasureDLG.c 
+iccarm.exe C:\New Folder\xiansd\STemWin\App\MeasureDLG.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 960 bytes of CODE  memory
+ 588 bytes of CONST memory
+ 264 bytes of DATA  memory
+
+Errors: none
+Warnings: none
+
+port.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\Third_Party\FreeRTOS\Source\portable\IAR\ARM_CM7\r0p1\port.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 472 bytes of CODE memory (+ 40 bytes shared)
+  12 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+portasm.s
+iasmarm.exe C:\New Folder\xiansd\Middlewares\Third_Party\FreeRTOS\Source\portable\IAR\ARM_CM7\r0p1\portasm.s -OC:\New Folder\xiansd\EWARM\xiansd\Obj -s+ -M<> -w+ -r --cpu Cortex-M7 --fpu VFPv5_sp -IC:\New Folder\xiansd\EWARM\..\Core\Inc\
+Errors:   0
+Warnings: 0
+Bytes: 180
+
+queue.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\Third_Party\FreeRTOS\Source\queue.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 2 786 bytes of CODE memory
+    64 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+scope_archive.c 
+iccarm.exe C:\New Folder\xiansd\Core\Src\scope_archive.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 948 bytes of CODE  memory
+  16 bytes of CONST memory
+
+Errors: none
+Warnings: none
+
+scope_core.c 
+iccarm.exe C:\New Folder\xiansd\Core\Src\scope_core.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 1 364 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+scope_measure.c 
+iccarm.exe C:\New Folder\xiansd\Core\Src\scope_measure.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 684 bytes of CODE  memory
+  16 bytes of CONST memory
+
+Errors: none
+Warnings: none
+
+scope_storage.c 
+iccarm.exe C:\New Folder\xiansd\Core\Src\scope_storage.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 1 320 bytes of CODE  memory
+   700 bytes of CONST memory
+
+Errors: none
+Warnings: none
+
+scope_uart_legacy.c 
+iccarm.exe C:\New Folder\xiansd\Core\Src\scope_uart_legacy.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+    422 bytes of CODE memory
+ 24 592 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+startup_stm32f746xx.s
+iasmarm.exe C:\New Folder\xiansd\EWARM\startup_stm32f746xx.s -OC:\New Folder\xiansd\EWARM\xiansd\Obj -s+ -M<> -w+ -r --cpu Cortex-M7 --fpu VFPv5_sp -IC:\New Folder\xiansd\EWARM\..\Core\Inc\
+Errors:   0
+Warnings: 0
+Bytes: 896
+
+STemwin_wrapper.c 
+iccarm.exe C:\New Folder\xiansd\STemWin\Target\STemwin_wrapper.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 558 bytes of CODE memory
+  37 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 284 bytes of CODE memory (+ 168 bytes shared)
+  12 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_adc.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_adc.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_adc_ex.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_adc_ex.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_cortex.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_cortex.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 604 bytes of CODE memory (+ 2 bytes shared)
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_crc.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_crc.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 460 bytes of CODE memory (+ 4 bytes shared)
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_crc_ex.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_crc_ex.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 114 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_dcmi.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_dcmi.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_dcmi_ex.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_dcmi_ex.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_dma.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_dma.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 1 630 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_dma2d.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_dma2d.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_dma_ex.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_dma_ex.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 1 230 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_dsi.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_dsi.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_eth.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_eth.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_exti.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_exti.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 334 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_flash.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_flash.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 834 bytes of CODE memory (+ 4 bytes shared)
+  28 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_flash_ex.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_flash_ex.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 748 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_gpio.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_gpio.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 854 bytes of CODE memory (+ 2 bytes shared)
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_hcd.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_hcd.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_i2c.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_i2c.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 9 230 bytes of CODE memory (+ 24 bytes shared)
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_i2c_ex.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_i2c_ex.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 126 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_ltdc.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_ltdc.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 2 208 bytes of CODE memory (+ 10 bytes shared)
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_ltdc_ex.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_ltdc_ex.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_msp.c 
+iccarm.exe C:\New Folder\xiansd\Core\Src\stm32f7xx_hal_msp.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 484 bytes of CODE  memory
+  40 bytes of CONST memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_pcd.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_pcd.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 2 384 bytes of CODE memory (+ 26 bytes shared)
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_pcd_ex.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_pcd_ex.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 144 bytes of CODE memory (+ 4 bytes shared)
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_pwr.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_pwr.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 408 bytes of CODE memory (+ 2 bytes shared)
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_pwr_ex.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_pwr_ex.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 664 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_qspi.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_qspi.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_rcc.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_rcc.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 1 894 bytes of CODE memory (+ 2 bytes shared)
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_rcc_ex.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_rcc_ex.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 1 904 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_rtc.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_rtc.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_rtc_ex.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_rtc_ex.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_sai.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_sai.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_sai_ex.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_sai_ex.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_sd.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_sd.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 5 052 bytes of CODE  memory (+ 12 bytes shared)
+    24 bytes of CONST memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_sdram.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_sdram.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 762 bytes of CODE memory (+ 10 bytes shared)
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_spdifrx.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_spdifrx.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_spi.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_spi.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_spi_ex.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_spi_ex.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_tim.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_tim.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 7 842 bytes of CODE memory (+ 44 bytes shared)
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_tim_ex.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_tim_ex.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 2 450 bytes of CODE memory (+ 12 bytes shared)
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_timebase_tim.c 
+iccarm.exe C:\New Folder\xiansd\Core\Src\stm32f7xx_hal_timebase_tim.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 148 bytes of CODE memory
+  64 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_uart.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_uart.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 4 614 bytes of CODE memory (+ 20 bytes shared)
+
+Errors: none
+Warnings: none
+
+stm32f7xx_hal_uart_ex.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_hal_uart_ex.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 186 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_it.c 
+iccarm.exe C:\New Folder\xiansd\Core\Src\stm32f7xx_it.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 62 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_ll_fmc.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_ll_fmc.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 914 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_ll_sdmmc.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_ll_sdmmc.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 1 510 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+stm32f7xx_ll_usb.c 
+iccarm.exe C:\New Folder\xiansd\Drivers\STM32F7xx_HAL_Driver\Src\stm32f7xx_ll_usb.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 3 760 bytes of CODE memory
+     4 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+stream_buffer.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\Third_Party\FreeRTOS\Source\stream_buffer.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 1 644 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+system_stm32f7xx.c 
+iccarm.exe C:\New Folder\xiansd\Core\Src\system_stm32f7xx.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 220 bytes of CODE  memory
+   8 bytes of CONST memory
+   4 bytes of DATA  memory
+
+Errors: none
+Warnings: none
+
+tasks.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\Third_Party\FreeRTOS\Source\tasks.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 4 072 bytes of CODE memory
+   300 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+timers.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\Third_Party\FreeRTOS\Source\timers.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 0 bytes of memory
+
+Errors: none
+Warnings: none
+
+usbd_conf.c 
+iccarm.exe C:\New Folder\xiansd\USB_DEVICE\Target\usbd_conf.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+   892 bytes of CODE memory
+ 1 028 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+usbd_core.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\ST\STM32_USB_Device_Library\Core\Src\usbd_core.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 772 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+usbd_ctlreq.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\ST\STM32_USB_Device_Library\Core\Src\usbd_ctlreq.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 1 098 bytes of CODE memory
+     1 byte  of DATA memory
+
+Errors: none
+Warnings: none
+
+usbd_desc.c 
+iccarm.exe C:\New Folder\xiansd\USB_DEVICE\App\usbd_desc.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 276 bytes of CODE memory
+ 336 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+usbd_ioreq.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\ST\STM32_USB_Device_Library\Core\Src\usbd_ioreq.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 106 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+usbd_msc.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\ST\STM32_USB_Device_Library\Class\MSC\Src\usbd_msc.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 520 bytes of CODE memory
+ 164 bytes of DATA memory
+
+Errors: none
+Warnings: none
+
+usbd_msc_bot.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\ST\STM32_USB_Device_Library\Class\MSC\Src\usbd_msc_bot.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 540 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+usbd_msc_data.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\ST\STM32_USB_Device_Library\Class\MSC\Src\usbd_msc_data.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 24 bytes of CONST memory
+
+Errors: none
+Warnings: none
+
+usbd_msc_scsi.c 
+iccarm.exe C:\New Folder\xiansd\Middlewares\ST\STM32_USB_Device_Library\Class\MSC\Src\usbd_msc_scsi.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 1 352 bytes of CODE memory
+
+Errors: none
+Warnings: none
+
+WindowDLG.c 
+iccarm.exe C:\New Folder\xiansd\STemWin\App\WindowDLG.c -D USE_HAL_DRIVER -D STM32F746xx -o C:\New Folder\xiansd\EWARM\xiansd\Obj --debug --endian=little --cpu=Cortex-M7 -e --fpu=VFPv5_sp --dlib_config D:\下载\arm\inc\c\DLib_Config_Full.h -I C:\New Folder\xiansd\EWARM/../Core/Inc\ -I C:\New Folder\xiansd\EWARM/../STemWin/Target\ -I C:\New Folder\xiansd\EWARM/../STemWin/App\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FreeRTOS/Source/portable/IAR/ARM_CM7/r0p1\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Device/ST/STM32F7xx/Include\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STemWin/inc\ -I C:\New Folder\xiansd\EWARM/../Drivers/CMSIS/Include\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/App\ -I C:\New Folder\xiansd\EWARM/../USB_DEVICE/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Core/Inc\ -I C:\New Folder\xiansd\EWARM/../Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc\ -I C:\New Folder\xiansd\EWARM/../FATFS/Target\ -I C:\New Folder\xiansd\EWARM/../Middlewares/Third_Party/FatFs/src\ -Ohz
+
+   IAR ANSI C/C++ Compiler V8.32.1.169/W32 for ARM
+   Copyright 1999-2018 IAR Systems AB.
+   PC-locked license - IAR Embedded Workbench for ARM
+ 
+ 254 bytes of CODE  memory
+ 884 bytes of CONST memory
+
+Errors: none
+Warnings: none
+
+Linking
+ilinkarm.exe C:\New Folder\xiansd\EWARM\xiansd\Obj\cmsis_os.o C:\New Folder\xiansd\EWARM\xiansd\Obj\croutine.o C:\New Folder\xiansd\EWARM\xiansd\Obj\display_backend.o C:\New Folder\xiansd\EWARM\xiansd\Obj\display_board.o C:\New Folder\xiansd\EWARM\xiansd\Obj\display_export.o C:\New Folder\xiansd\EWARM\xiansd\Obj\display_sd.o C:\New Folder\xiansd\EWARM\xiansd\Obj\display_touch.o C:\New Folder\xiansd\EWARM\xiansd\Obj\display_usb.o C:\New Folder\xiansd\EWARM\xiansd\Obj\display_view.o C:\New Folder\xiansd\EWARM\xiansd\Obj\event_groups.o C:\New Folder\xiansd\EWARM\xiansd\Obj\ff.o C:\New Folder\xiansd\EWARM\xiansd\Obj\freertos.o C:\New Folder\xiansd\EWARM\xiansd\Obj\GUI_App.o C:\New Folder\xiansd\EWARM\xiansd\Obj\GUI_X_OS.o C:\New Folder\xiansd\EWARM\xiansd\Obj\GUIConf.o C:\New Folder\xiansd\EWARM\xiansd\Obj\heap_4.o C:\New Folder\xiansd\EWARM\xiansd\Obj\HW_Init.o C:\New Folder\xiansd\EWARM\xiansd\Obj\list.o C:\New Folder\xiansd\EWARM\xiansd\Obj\main.o C:\New Folder\xiansd\EWARM\xiansd\Obj\MeasureDLG.o C:\New Folder\xiansd\EWARM\xiansd\Obj\port.o C:\New Folder\xiansd\EWARM\xiansd\Obj\portasm.o C:\New Folder\xiansd\EWARM\xiansd\Obj\queue.o C:\New Folder\xiansd\EWARM\xiansd\Obj\scope_archive.o C:\New Folder\xiansd\EWARM\xiansd\Obj\scope_core.o C:\New Folder\xiansd\EWARM\xiansd\Obj\scope_measure.o C:\New Folder\xiansd\EWARM\xiansd\Obj\scope_storage.o C:\New Folder\xiansd\EWARM\xiansd\Obj\scope_uart_legacy.o C:\New Folder\xiansd\EWARM\xiansd\Obj\startup_stm32f746xx.o C:\New Folder\xiansd\Middlewares\ST\STemWin\Lib\STemWin_CM7_OS_wc32_ot_ARGB.a C:\New Folder\xiansd\EWARM\xiansd\Obj\STemwin_wrapper.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_adc.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_adc_ex.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_cortex.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_crc.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_crc_ex.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_dcmi.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_dcmi_ex.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_dma.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_dma2d.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_dma_ex.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_dsi.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_eth.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_exti.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_flash.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_flash_ex.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_gpio.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_hcd.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_i2c.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_i2c_ex.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_ltdc.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_ltdc_ex.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_msp.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_pcd.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_pcd_ex.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_pwr.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_pwr_ex.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_qspi.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_rcc.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_rcc_ex.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_rtc.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_rtc_ex.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_sai.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_sai_ex.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_sd.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_sdram.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_spdifrx.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_spi.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_spi_ex.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_tim.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_tim_ex.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_timebase_tim.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_uart.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_hal_uart_ex.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_it.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_ll_fmc.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_ll_sdmmc.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stm32f7xx_ll_usb.o C:\New Folder\xiansd\EWARM\xiansd\Obj\stream_buffer.o C:\New Folder\xiansd\EWARM\xiansd\Obj\system_stm32f7xx.o C:\New Folder\xiansd\EWARM\xiansd\Obj\tasks.o C:\New Folder\xiansd\EWARM\xiansd\Obj\timers.o C:\New Folder\xiansd\EWARM\xiansd\Obj\usbd_conf.o C:\New Folder\xiansd\EWARM\xiansd\Obj\usbd_core.o C:\New Folder\xiansd\EWARM\xiansd\Obj\usbd_ctlreq.o C:\New Folder\xiansd\EWARM\xiansd\Obj\usbd_desc.o C:\New Folder\xiansd\EWARM\xiansd\Obj\usbd_ioreq.o C:\New Folder\xiansd\EWARM\xiansd\Obj\usbd_msc.o C:\New Folder\xiansd\EWARM\xiansd\Obj\usbd_msc_bot.o C:\New Folder\xiansd\EWARM\xiansd\Obj\usbd_msc_data.o C:\New Folder\xiansd\EWARM\xiansd\Obj\usbd_msc_scsi.o C:\New Folder\xiansd\EWARM\xiansd\Obj\WindowDLG.o --redirect _Printf=_PrintfFull --redirect _Scanf=_ScanfFull --no_out_extension -o C:\New Folder\xiansd\EWARM\xiansd\Exe\xiansd.out --map C:\New Folder\xiansd\EWARM\xiansd\List\xiansd.map --config C:\New Folder\xiansd\EWARM/stm32f746xx_flash.icf --semihosting --entry __iar_program_start --vfe --text_out locale
+
+   IAR ELF Linker V8.32.1.169/W32 for ARM
+   Copyright 2007-2018 IAR Systems AB.
+
+  159 221 bytes of readonly  code memory
+   18 775 bytes of readonly  data memory
+   74 082 bytes of readwrite data memory
+
+Errors: none
+Warnings: none
+
+Link time:   0.41 (CPU)   0.42 (elapsed)
+
+xiansd.out
+Converting
+ielftool.exe --ihex --verbose C:\New Folder\xiansd\EWARM\xiansd\Exe\xiansd.out C:\New Folder\xiansd\EWARM\xiansd\Exe\xiansd.hex
+
+   IAR ELF Tool V10.4.6.1115 [BUILT locally]
+   Copyright 2007-2018 IAR Systems AB.
+
+Loading C:\New Folder\xiansd\EWARM\xiansd\Exe\xiansd.out
+Saving ihex file to C:\New Folder\xiansd\EWARM\xiansd\Exe\xiansd.hex
+
+
+Total number of errors: 0
+Total number of warnings: 0
+

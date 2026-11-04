@@ -1272,6 +1272,12 @@
     "sha256": "07c154ecf4bb9ebc2ba5d90db2d952bdc43447c27a41faf6e985d7ef6c09d0d7"
   },
   {
+    "path": "downloads/snapshot-20261104/显示端完整工程_20261104.zip",
+    "source": "snapshot-20261104",
+    "bytes": 65149549,
+    "sha256": "df961b1a9c265a0da48353a6962a8d02fdb9b9c2ec90a36eb52dcede9478a050"
+  },
+  {
     "path": "firmware/display/.clang-format",
     "source": "snapshot-20261104",
     "bytes": 755,

@@ -3,24 +3,24 @@
 
 #include "stm32f7xx_hal.h"
 
-#define UART_CHANNEL_COUNT          5
-#define UART_TX_BUFFER_SIZE         258
-#define UART_FRAME_HEADER_0         0xAA
-#define UART_FRAME_HEADER_1         0x55
-#define UART_FRAME_TYPE_DATA        0x01
+#define UART_CHANNEL_COUNT 5
+#define UART_TX_BUFFER_SIZE 258
+#define UART_FRAME_HEADER_0 0xAA
+#define UART_FRAME_HEADER_1 0x55
+#define UART_FRAME_TYPE_DATA 0x01
 
-#define UART_SCAN_TIME_10MS         0
-#define UART_SCAN_TIME_5MS          1
-#define UART_SCAN_TIME_1MS          2
+#define UART_SCAN_TIME_10MS 0
+#define UART_SCAN_TIME_5MS 1
+#define UART_SCAN_TIME_1MS 2
 
 typedef struct
 {
-  uint32_t CH1_count;
-  uint32_t CH2_count;
-  uint32_t CH3_count;
-  uint32_t CH4_count;
-  uint32_t CH5_count;
-  uint32_t pwm_count;  /* PWM 频率挡位：0～5 */
+    uint32_t CH1_count;
+    uint32_t CH2_count;
+    uint32_t CH3_count;
+    uint32_t CH4_count;
+    uint32_t CH5_count;
+    uint32_t pwm_count; /* PWM 频率挡位：0～5 */
 } Command_count;
 
 extern Command_count command_count;

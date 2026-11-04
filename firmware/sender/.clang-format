@@ -1,0 +1,24 @@
+# 业务代码统一采用 4 空格缩进，保留原有头文件顺序和说明注释。
+BasedOnStyle: LLVM
+IndentWidth: 4
+ContinuationIndentWidth: 4
+UseTab: Never
+ColumnLimit: 100
+BreakBeforeBraces: Allman
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Never
+AllowShortCaseLabelsOnASingleLine: false
+IndentCaseLabels: true
+SortIncludes: Never
+BreakStringLiterals: false
+ReflowComments: Never
+AlignConsecutiveMacros: None
+AlignConsecutiveAssignments: None
+AlignConsecutiveDeclarations: None
+PointerAlignment: Right
+SpaceBeforeParens: ControlStatements
+InsertBraces: false
+SeparateDefinitionBlocks: Always
+MaxEmptyLinesToKeep: 1

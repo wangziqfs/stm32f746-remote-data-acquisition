@@ -1,4 +1,4 @@
-/* 中文：使用真实ST USB core，仅替换HAL依赖和日志配置。 */
+/* 使用真实ST USB core，仅替换HAL依赖和日志配置。 */
 #ifndef USB_CORE_TEST_CONF
 #define USB_CORE_TEST_CONF
 #include <stdint.h>

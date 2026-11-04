@@ -1,4 +1,4 @@
-﻿  /**
+﻿/**
   ******************************************************************************
   * @file    STemWin_wrapper.c
   * @author  MCD Application Team
@@ -41,11 +41,11 @@
   * EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
   *
   ******************************************************************************
-  */ 
+  */
 
 /* Includes ------------------------------------------------------------------*/
 #include "STemwin_wrapper.h"
-/* 中文：图形初始化失败进入统一故障入口。 */
+/* 图形初始化失败进入统一故障入口。 */
 #include "display_board.h"
 #include "GUI_Private.h"
 #include "WM.h"
@@ -57,42 +57,41 @@
 /** @defgroup LCD CONFIGURATION
 * @brief This file contains the LCD Configuration
 * @{
-*/ 
+*/
 
 /** @defgroup LCD CONFIGURATION_Private_TypesDefinitions
 * @{
-*/ 
+*/
 /**
 * @}
-*/ 
+*/
 
-#define XSIZE_PHYS      480
-#define YSIZE_PHYS      272   
+#define XSIZE_PHYS 480
+#define YSIZE_PHYS 272
 
-#define NUM_BUFFERS 2 /* 中文：原生emWin双缓冲，空白期统一换屏。 */
-#define NUM_VSCREENS        1  /* Number of virtual screens to be used */
+#define NUM_BUFFERS 2  /* 原生emWin双缓冲，空白期统一换屏。 */
+#define NUM_VSCREENS 1 /* Number of virtual screens to be used */
 
-#define COLOR_CONVERSION_0      GUICC_M565
-#define DISPLAY_DRIVER_0        GUIDRV_LIN_16
+#define COLOR_CONVERSION_0 GUICC_M565
+#define DISPLAY_DRIVER_0 GUIDRV_LIN_16
 
-#define LCD_LAYER0_FRAME_BUFFER        ((uint32_t)0xc0000000) /* LTDC Layer 0 frame buffer */
+#define LCD_LAYER0_FRAME_BUFFER ((uint32_t)0xc0000000) /* LTDC Layer 0 frame buffer */
 
-extern LTDC_HandleTypeDef    hltdc;
-/* 中文：记录LTDC真实完成的换屏次数，便于观察刷新是否持续。 */
+extern LTDC_HandleTypeDef hltdc;
+/* 记录LTDC真实完成的换屏次数，便于观察刷新是否持续。 */
 volatile uint32_t display_presented_frames;
-static          LCD_LayerPropTypedef          layer_prop[GUI_NUM_LAYERS];
-volatile char   TransferInProgress  = 0;
+static LCD_LayerPropTypedef layer_prop[GUI_NUM_LAYERS];
+volatile char TransferInProgress = 0;
 
 #if (GUI_USE_ARGB == 0)
 static U32 _aBuffer[XSIZE_PHYS * sizeof(U32) * 3];
-static U32 * _pBuffer_DMA2D = &_aBuffer[XSIZE_PHYS * sizeof(U32) * 0];
+static U32 *_pBuffer_DMA2D = &_aBuffer[XSIZE_PHYS * sizeof(U32) * 0];
 #endif
 
-static const LCD_API_COLOR_CONV * apColorConvAPI[] = 
-{
-  COLOR_CONVERSION_0,
+static const LCD_API_COLOR_CONV *apColorConvAPI[] = {
+    COLOR_CONVERSION_0,
 #if GUI_NUM_LAYERS > 1
-  COLOR_CONVERSION_1,
+    COLOR_CONVERSION_1,
 #endif
 };
 
@@ -102,35 +101,36 @@ static const LCD_API_COLOR_CONV * apColorConvAPI[] =
   *                the configuration information for the specified LTDC.
   * @retval None
   */
-/* 中文：修正模板回调拼写，与HAL真实LineEvent接口对应。 */
-void HAL_LTDC_LineEventCallback(LTDC_HandleTypeDef *hltdc) 
+/* 修正模板回调拼写，与HAL真实LineEvent接口对应。 */
+void HAL_LTDC_LineEventCallback(LTDC_HandleTypeDef *hltdc)
 {
-  U32 Addr;
-  U32 layer;
+    U32 Addr;
+    U32 layer;
 
-  for (layer = 0; layer < GUI_NUM_LAYERS; layer++)
-  {
-    if (layer_prop[layer].pending_buffer >= 0) 
+    for (layer = 0; layer < GUI_NUM_LAYERS; layer++)
     {
-      /* Calculate address of buffer to be used  as visible frame buffer */
-      Addr = layer_prop[layer].address + \
-             layer_prop[layer].xSize * layer_prop[layer].ySize * layer_prop[layer].pending_buffer * layer_prop[layer].BytesPerPixel;
-      
-      __HAL_LTDC_LAYER(hltdc, layer)->CFBAR = Addr;
-     
-      __HAL_LTDC_RELOAD_CONFIG(hltdc);
-      
-      /* Notify STemWin that buffer is used */
-      GUI_MULTIBUF_ConfirmEx(layer, layer_prop[layer].pending_buffer);
+        if (layer_prop[layer].pending_buffer >= 0)
+        {
+            /* Calculate address of buffer to be used  as visible frame buffer */
+            Addr = layer_prop[layer].address + layer_prop[layer].xSize * layer_prop[layer].ySize *
+                                                   layer_prop[layer].pending_buffer *
+                                                   layer_prop[layer].BytesPerPixel;
 
-      /* 中文：仅在真实切换显存后增加刷新诊断计数。 */
-      display_presented_frames++;
-      /* Clear pending buffer flag of layer */
-      layer_prop[layer].pending_buffer = -1;
+            __HAL_LTDC_LAYER(hltdc, layer)->CFBAR = Addr;
+
+            __HAL_LTDC_RELOAD_CONFIG(hltdc);
+
+            /* Notify STemWin that buffer is used */
+            GUI_MULTIBUF_ConfirmEx(layer, layer_prop[layer].pending_buffer);
+
+            /* 仅在真实切换显存后增加刷新诊断计数。 */
+            display_presented_frames++;
+            /* Clear pending buffer flag of layer */
+            layer_prop[layer].pending_buffer = -1;
+        }
     }
-  }
-  
-  HAL_LTDC_ProgramLineEvent(hltdc, 0);
+
+    HAL_LTDC_ProgramLineEvent(hltdc, 0);
 }
 
 /**
@@ -139,65 +139,71 @@ void HAL_LTDC_LineEventCallback(LTDC_HandleTypeDef *hltdc)
   * @param  None
   * @retval None
   */
-void LCD_X_Config(void) 
+void LCD_X_Config(void)
 {
-  U32 i;
+    U32 i;
 
-  /* At first initialize use of multiple buffers on demand */
+    /* At first initialize use of multiple buffers on demand */
 #if (NUM_BUFFERS > 1)
-  for (i = 0; i < GUI_NUM_LAYERS; i++) 
-  {
-    GUI_MULTIBUF_ConfigEx(i, NUM_BUFFERS);
-  }
+    for (i = 0; i < GUI_NUM_LAYERS; i++)
+    {
+        GUI_MULTIBUF_ConfigEx(i, NUM_BUFFERS);
+    }
 #endif
 
-  /* Set display driver and color conversion for 1st layer */
-  GUI_DEVICE_CreateAndLink(DISPLAY_DRIVER_0, COLOR_CONVERSION_0, 0, 0);
+    /* Set display driver and color conversion for 1st layer */
+    GUI_DEVICE_CreateAndLink(DISPLAY_DRIVER_0, COLOR_CONVERSION_0, 0, 0);
 
-  /* Set size of 1st layer */
-  if (LCD_GetSwapXYEx(0)) {
-    LCD_SetSizeEx (0, YSIZE_PHYS, XSIZE_PHYS);
-    LCD_SetVSizeEx(0, YSIZE_PHYS * NUM_VSCREENS, XSIZE_PHYS);
-  } else {
-    LCD_SetSizeEx (0, XSIZE_PHYS, YSIZE_PHYS);
-    LCD_SetVSizeEx(0, XSIZE_PHYS, YSIZE_PHYS * NUM_VSCREENS);
-  }
+    /* Set size of 1st layer */
+    if (LCD_GetSwapXYEx(0))
+    {
+        LCD_SetSizeEx(0, YSIZE_PHYS, XSIZE_PHYS);
+        LCD_SetVSizeEx(0, YSIZE_PHYS * NUM_VSCREENS, XSIZE_PHYS);
+    }
+    else
+    {
+        LCD_SetSizeEx(0, XSIZE_PHYS, YSIZE_PHYS);
+        LCD_SetVSizeEx(0, XSIZE_PHYS, YSIZE_PHYS * NUM_VSCREENS);
+    }
 #if (GUI_NUM_LAYERS > 1)
-  /* Set display driver and color conversion for 2nd layer */
-  GUI_DEVICE_CreateAndLink(DISPLAY_DRIVER_1, COLOR_CONVERSION_1, 0, 1);
+    /* Set display driver and color conversion for 2nd layer */
+    GUI_DEVICE_CreateAndLink(DISPLAY_DRIVER_1, COLOR_CONVERSION_1, 0, 1);
 
-  /* Set size of 2nd layer */
-  if (LCD_GetSwapXYEx(1)) {
-    LCD_SetSizeEx (1, YSIZE_PHYS, XSIZE_PHYS);
-    LCD_SetVSizeEx(1, YSIZE_PHYS * NUM_VSCREENS, XSIZE_PHYS);
-  } else {
-    LCD_SetSizeEx (1, XSIZE_PHYS, YSIZE_PHYS);
-    LCD_SetVSizeEx(1, XSIZE_PHYS, YSIZE_PHYS * NUM_VSCREENS);
-  }
+    /* Set size of 2nd layer */
+    if (LCD_GetSwapXYEx(1))
+    {
+        LCD_SetSizeEx(1, YSIZE_PHYS, XSIZE_PHYS);
+        LCD_SetVSizeEx(1, YSIZE_PHYS * NUM_VSCREENS, XSIZE_PHYS);
+    }
+    else
+    {
+        LCD_SetSizeEx(1, XSIZE_PHYS, YSIZE_PHYS);
+        LCD_SetVSizeEx(1, XSIZE_PHYS, YSIZE_PHYS * NUM_VSCREENS);
+    }
 #endif
 
-  /*Initialize GUI Layer structure */
-  layer_prop[0].address = LCD_LAYER0_FRAME_BUFFER;
+    /*Initialize GUI Layer structure */
+    layer_prop[0].address = LCD_LAYER0_FRAME_BUFFER;
 
-#if (GUI_NUM_LAYERS > 1)    
-  layer_prop[1].address = LCD_LAYER1_FRAME_BUFFER; 
+#if (GUI_NUM_LAYERS > 1)
+    layer_prop[1].address = LCD_LAYER1_FRAME_BUFFER;
 #endif
 
-  /* Setting up VRam address and custom functions for CopyBuffer-, CopyRect- and FillRect operations */
-  for (i = 0; i < GUI_NUM_LAYERS; i++) 
-  {
-    layer_prop[i].pColorConvAPI = (LCD_API_COLOR_CONV *)apColorConvAPI[i];
+    /* Setting up VRam address and custom functions for CopyBuffer-, CopyRect- and FillRect operations */
+    for (i = 0; i < GUI_NUM_LAYERS; i++)
+    {
+        layer_prop[i].pColorConvAPI = (LCD_API_COLOR_CONV *)apColorConvAPI[i];
 
-    /* 中文：记录真实尺寸供后续缓冲地址计算，避免依赖尚未收到的SETSIZE命令。 */
-    layer_prop[i].xSize = XSIZE_PHYS;
-    layer_prop[i].ySize = YSIZE_PHYS;
-    layer_prop[i].pending_buffer = -1;
+        /* 记录真实尺寸供后续缓冲地址计算，避免依赖尚未收到的SETSIZE命令。 */
+        layer_prop[i].xSize = XSIZE_PHYS;
+        layer_prop[i].ySize = YSIZE_PHYS;
+        layer_prop[i].pending_buffer = -1;
 
-    /* Remember color depth for further operations */
-    layer_prop[i].BytesPerPixel = LCD_GetBitsPerPixelEx(i) >> 3;
-    /* Set VRAM address */
-    LCD_SetVRAMAddrEx(i, (void *)(layer_prop[i].address));
-  }
+        /* Remember color depth for further operations */
+        layer_prop[i].BytesPerPixel = LCD_GetBitsPerPixelEx(i) >> 3;
+        /* Set VRAM address */
+        LCD_SetVRAMAddrEx(i, (void *)(layer_prop[i].address));
+    }
 }
 
 /**
@@ -211,122 +217,127 @@ void LCD_X_Config(void)
   * @param  pData     :Pointer to a LCD_X_DATA structure
   * @retval Status (-1 : Error,  0 : Ok)
   */
-int LCD_X_DisplayDriver(unsigned LayerIndex, unsigned Cmd, void * pData) 
+int LCD_X_DisplayDriver(unsigned LayerIndex, unsigned Cmd, void *pData)
 {
- int r = 0;
-  U32 addr;
-  int xPos, yPos;
-  U32 Color;
-    
-  switch (Cmd) 
-  {
-  /* 中文：FMC/LTDC已由GRAPHICS_HW_Init完成，不重复重置硬件。 */
-  case LCD_X_INITCONTROLLER:
-    /* 中文：启动第一条行事件，后续回调负责续约；不启动则双缓冲永远等不到确认。 */
-    if(HAL_LTDC_ProgramLineEvent(&hltdc,0)!=HAL_OK)r=-1;
-    break;
+    int r = 0;
+    U32 addr;
+    int xPos, yPos;
+    U32 Color;
 
-  case LCD_X_SETORG: 
-    addr = layer_prop[LayerIndex].address + ((LCD_X_SETORG_INFO *)pData)->yPos * layer_prop[LayerIndex].xSize * layer_prop[LayerIndex].BytesPerPixel;
-    HAL_LTDC_SetAddress(&hltdc, addr, LayerIndex);
-    break;
-
-  case LCD_X_SHOWBUFFER: 
-    layer_prop[LayerIndex].pending_buffer = ((LCD_X_SHOWBUFFER_INFO *)pData)->Index;
-    break;
-
-  case LCD_X_SETLUTENTRY: 
-    HAL_LTDC_ConfigCLUT(&hltdc, (uint32_t *)&(((LCD_X_SETLUTENTRY_INFO *)pData)->Color), 1, LayerIndex);
-    break;
-
-  case LCD_X_ON: 
-    __HAL_LTDC_ENABLE(&hltdc);
-    break;
-
-  case LCD_X_OFF: 
-    __HAL_LTDC_DISABLE(&hltdc);
-    break;
-    
-  case LCD_X_SETVIS:
-    if(((LCD_X_SETVIS_INFO *)pData)->OnOff  == ENABLE )
+    switch (Cmd)
     {
-      __HAL_LTDC_LAYER_ENABLE(&hltdc, LayerIndex); 
+        /* FMC/LTDC已由GRAPHICS_HW_Init完成，不重复重置硬件。 */
+        case LCD_X_INITCONTROLLER:
+            /* 启动第一条行事件，后续回调负责续约；不启动则双缓冲永远等不到确认。 */
+            if (HAL_LTDC_ProgramLineEvent(&hltdc, 0) != HAL_OK)
+                r = -1;
+            break;
+
+        case LCD_X_SETORG:
+            addr = layer_prop[LayerIndex].address + ((LCD_X_SETORG_INFO *)pData)->yPos *
+                                                        layer_prop[LayerIndex].xSize *
+                                                        layer_prop[LayerIndex].BytesPerPixel;
+            HAL_LTDC_SetAddress(&hltdc, addr, LayerIndex);
+            break;
+
+        case LCD_X_SHOWBUFFER:
+            layer_prop[LayerIndex].pending_buffer = ((LCD_X_SHOWBUFFER_INFO *)pData)->Index;
+            break;
+
+        case LCD_X_SETLUTENTRY:
+            HAL_LTDC_ConfigCLUT(&hltdc, (uint32_t *)&(((LCD_X_SETLUTENTRY_INFO *)pData)->Color), 1,
+                                LayerIndex);
+            break;
+
+        case LCD_X_ON:
+            __HAL_LTDC_ENABLE(&hltdc);
+            break;
+
+        case LCD_X_OFF:
+            __HAL_LTDC_DISABLE(&hltdc);
+            break;
+
+        case LCD_X_SETVIS:
+            if (((LCD_X_SETVIS_INFO *)pData)->OnOff == ENABLE)
+            {
+                __HAL_LTDC_LAYER_ENABLE(&hltdc, LayerIndex);
+            }
+            else
+            {
+                __HAL_LTDC_LAYER_DISABLE(&hltdc, LayerIndex);
+            }
+            __HAL_LTDC_RELOAD_CONFIG(&hltdc);
+            break;
+
+        case LCD_X_SETPOS:
+            HAL_LTDC_SetWindowPosition(&hltdc, ((LCD_X_SETPOS_INFO *)pData)->xPos,
+                                       ((LCD_X_SETPOS_INFO *)pData)->yPos, LayerIndex);
+            break;
+
+        case LCD_X_SETSIZE:
+            GUI_GetLayerPosEx(LayerIndex, &xPos, &yPos);
+            layer_prop[LayerIndex].xSize = ((LCD_X_SETSIZE_INFO *)pData)->xSize;
+            layer_prop[LayerIndex].ySize = ((LCD_X_SETSIZE_INFO *)pData)->ySize;
+            HAL_LTDC_SetWindowPosition(&hltdc, xPos, yPos, LayerIndex);
+            break;
+
+        case LCD_X_SETALPHA:
+            HAL_LTDC_SetAlpha(&hltdc, ((LCD_X_SETALPHA_INFO *)pData)->Alpha, LayerIndex);
+            break;
+
+        case LCD_X_SETCHROMAMODE:
+            if (((LCD_X_SETCHROMAMODE_INFO *)pData)->ChromaMode != 0)
+            {
+                HAL_LTDC_EnableColorKeying(&hltdc, LayerIndex);
+            }
+            else
+            {
+                HAL_LTDC_DisableColorKeying(&hltdc, LayerIndex);
+            }
+            break;
+
+        case LCD_X_SETCHROMA:
+
+            Color = ((((LCD_X_SETCHROMA_INFO *)pData)->ChromaMin & 0xFF0000) >> 16) |
+                    (((LCD_X_SETCHROMA_INFO *)pData)->ChromaMin & 0x00FF00) |
+                    ((((LCD_X_SETCHROMA_INFO *)pData)->ChromaMin & 0x0000FF) << 16);
+
+            HAL_LTDC_ConfigColorKeying(&hltdc, Color, LayerIndex);
+            break;
+
+        default:
+            r = -1;
     }
-    else
-    {
-      __HAL_LTDC_LAYER_DISABLE(&hltdc, LayerIndex); 
-    }
-    __HAL_LTDC_RELOAD_CONFIG(&hltdc); 
-    break;
-    
-  case LCD_X_SETPOS: 
-    HAL_LTDC_SetWindowPosition(&hltdc, 
-                               ((LCD_X_SETPOS_INFO *)pData)->xPos, 
-                               ((LCD_X_SETPOS_INFO *)pData)->yPos, 
-                               LayerIndex);
-    break;
-
-  case LCD_X_SETSIZE:
-    GUI_GetLayerPosEx(LayerIndex, &xPos, &yPos);
-    layer_prop[LayerIndex].xSize = ((LCD_X_SETSIZE_INFO *)pData)->xSize;
-    layer_prop[LayerIndex].ySize = ((LCD_X_SETSIZE_INFO *)pData)->ySize;
-    HAL_LTDC_SetWindowPosition(&hltdc, xPos, yPos, LayerIndex);
-    break;
-
-  case LCD_X_SETALPHA:
-    HAL_LTDC_SetAlpha(&hltdc, ((LCD_X_SETALPHA_INFO *)pData)->Alpha, LayerIndex);
-    break;
-
-  case LCD_X_SETCHROMAMODE:
-    if(((LCD_X_SETCHROMAMODE_INFO *)pData)->ChromaMode != 0)
-    {
-      HAL_LTDC_EnableColorKeying(&hltdc, LayerIndex);
-    }
-    else
-    {
-      HAL_LTDC_DisableColorKeying(&hltdc, LayerIndex);      
-    }
-    break;
-
-  case LCD_X_SETCHROMA:
-
-    Color = ((((LCD_X_SETCHROMA_INFO *)pData)->ChromaMin & 0xFF0000) >> 16) |\
-             (((LCD_X_SETCHROMA_INFO *)pData)->ChromaMin & 0x00FF00) |\
-            ((((LCD_X_SETCHROMA_INFO *)pData)->ChromaMin & 0x0000FF) << 16);
-    
-    HAL_LTDC_ConfigColorKeying(&hltdc, Color, LayerIndex);
-    break;
-
-  default:
-    r = -1;
-  }
-  return r; 
+    return r;
 }
 
 void GRAPHICS_HW_Init(void)
-{ 
-  MX_FMC_Init(); 
-  MX_SDRAM_InitEx();
-  MX_LCD_Init();      /* LTDC struc, layer struct */
- 
+{
+    MX_FMC_Init();
+    MX_SDRAM_InitEx();
+    MX_LCD_Init(); /* LTDC struc, layer struct */
 }
 
 void GRAPHICS_Init(void)
 {
-  /* Initialize the GUI */
-  /* 中文：GUI初始化在唯一RTOS任务中执行；失败不能继续创建窗口。 */
-  if(GUI_Init()!=0)Display_Fatal(0x301);
+    /* Initialize the GUI */
+    /* GUI初始化在唯一RTOS任务中执行；失败不能继续创建窗口。 */
+    if (GUI_Init() != 0)
+        Display_Fatal(0x301);
 
-/* Enable the multi-buffering functionality */
-  WM_MULTIBUF_Enable(1); /* 中文：所有窗口共同使用原生双缓冲，不混用旧画布呈现器。 */
+    /* Enable the multi-buffering functionality */
+    WM_MULTIBUF_Enable(1); /* 所有窗口共同使用原生双缓冲，不混用旧画布呈现器。 */
 
-  /* Activate the use of memory device feature */
-     /* USER CODE BEGIN WM_SetCreateFlags */
-      //WM_SetCreateFlags(WM_CF_MEMDEV);
+    /* Activate the use of memory device feature */
+    /* USER CODE BEGIN WM_SetCreateFlags */
+    //WM_SetCreateFlags(WM_CF_MEMDEV);
     /* USER CODE END WM_SetCreateFlags */
 }
 
 /************************ (C) COPYRIGHT STMicroelectronics *****END OF FILE****/
 
-/* 中文：导出截图等待原生缓冲交换完成，避免图像与冻结帧不一致。 */
-int Display_FrameReady(void){return layer_prop[0].pending_buffer<0;}
+/* 导出截图等待原生缓冲交换完成，避免图像与冻结帧不一致。 */
+int Display_FrameReady(void)
+{
+    return layer_prop[0].pending_buffer < 0;
+}

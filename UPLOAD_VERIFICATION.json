@@ -38,5 +38,49 @@
     "zip_crc_verified": true,
     "size": 77290295,
     "sha256": "d5dc2d1af94377caa83d5ebc156a9f678dd54bd32c11a620d62a735b9a32b64d"
+  },
+  "snapshot_20261104": {
+    "date": "2026-11-04",
+    "packages": [
+      {
+        "project": "display",
+        "file": "显示端完整工程_20261104.zip",
+        "bytes": 65149549,
+        "sha256": "df961b1a9c265a0da48353a6962a8d02fdb9b9c2ec90a36eb52dcede9478a050",
+        "files": 1336,
+        "zip_crc_and_all_source_hashes_verified": true
+      },
+      {
+        "project": "sender",
+        "file": "发送端完整工程_20261104.zip",
+        "bytes": 1749182,
+        "sha256": "ee63700b12c1d18fd4c128d17933ccd3724632f9c01ca88a8acc8df9e84d46d4",
+        "files": 166,
+        "zip_crc_and_all_source_hashes_verified": true
+      }
+    ],
+    "fresh_checks": [
+      {
+        "check": "display-basic",
+        "exit_code": 0,
+        "log": "C:\\New Folder\\ceju\\tmp\\snapshot-20261104\\display-basic.log"
+      },
+      {
+        "check": "display-advanced",
+        "exit_code": 0,
+        "log": "C:\\New Folder\\ceju\\tmp\\snapshot-20261104\\display-advanced.log"
+      },
+      {
+        "check": "sender",
+        "exit_code": 0,
+        "log": "C:\\New Folder\\ceju\\tmp\\snapshot-20261104\\sender.log"
+      },
+      {
+        "check": "viewer",
+        "exit_code": 0,
+        "log": "C:\\New Folder\\ceju\\tmp\\snapshot-20261104\\viewer.log"
+      }
+    ],
+    "hardware_reflashed": false
   }
 }

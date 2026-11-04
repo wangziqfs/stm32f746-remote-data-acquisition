@@ -1,8 +1,8 @@
-﻿  /**
+﻿/**
   ******************************************************************************
   * @file    GUI_App.c
   * @author  MCD Application Team
-  * @brief   中文：用户两图界面与真实协议后台调度  
+  * @brief   用户两图界面与真实协议后台调度  
   ******************************************************************************
   * @attention
   *
@@ -42,42 +42,53 @@
   *
   ******************************************************************************
   */
-/* 中文：用户页面与底层的接合入口，页面控件仍由用户在GUIBuilder编辑。 */
+/* 用户页面与底层的接合入口，页面控件仍由用户在GUIBuilder编辑。 */
 #include "GUI_App.h"
 #include "GUI.h"
 #include "DIALOG.h"
 #include "display_backend.h"
 #include "display_board.h"
 #include "cmsis_os.h"
-/* 中文：保存区独立于两块显存与GUI堆，使用8MiB SDRAM内的空闲区域。 */
+/* 保存区独立于两块显存与GUI堆，使用8MiB SDRAM内的空闲区域。 */
 #include "display_export.h"
 #include "main.h"
 extern volatile uint32_t display_presented_frames;
 extern int Display_FrameReady(void);
 extern WM_HWIN CreateWindow(void);
-void GRAPHICS_MainTask(void){
-  /* 中文：接收已在默认任务启动；此处仅创建用户保留的窗口，不生成演示样本。 */
-  Display_TouchInit();
-  if(!CreateWindow())Display_Fatal(0x302);
-  Display_ExportInit((uint8_t*)0xC0200000u,(uint16_t*)0xC0180000u);
-  display_stage=3;
-  for(;;){
-    uint8_t saving;
-    Display_BackendPoll();
-    Display_TouchPoll();
-    GUI_Exec();
-    /* 中文：GUI完整执行后等行中断确认前台，再保存；导出状态机不会停止UART后台。 */
-    saving=display_save_state;
+
+void GRAPHICS_MainTask(void)
+{
+    /* 接收已在默认任务启动；此处仅创建用户保留的窗口，不生成演示样本。 */
+    Display_TouchInit();
+    if (!CreateWindow())
+        Display_Fatal(0x302);
+    Display_ExportInit((uint8_t *)0xC0200000u, (uint16_t *)0xC0180000u);
+    display_stage = 3;
+    for (;;)
     {
-      uint32_t front,presented,key;int settled;const uint16_t *pixels;
-      /* 中文：三个状态须原子读取，防止行中断刚好交换后，旧地址配上新计数导致图数错帧。 */
-      key=__get_PRIMASK();__disable_irq();
-      front=LTDC_Layer1->CFBAR;presented=display_presented_frames;settled=Display_FrameReady();
-      __set_PRIMASK(key);
-      pixels=(front==0xC0000000u||front==0xC003FC00u)?(const uint16_t*)front:NULL;
-      Display_ExportPoll(pixels,presented,settled,HAL_GetTick());
+        uint8_t saving;
+        Display_BackendPoll();
+        Display_TouchPoll();
+        GUI_Exec();
+        /* GUI完整执行后等行中断确认前台，再保存；导出状态机不会停止UART后台。 */
+        saving = display_save_state;
+        {
+            uint32_t front, presented, key;
+            int settled;
+            const uint16_t *pixels;
+            /* 三个状态须原子读取，防止行中断刚好交换后，旧地址配上新计数导致图数错帧。 */
+            key = __get_PRIMASK();
+            __disable_irq();
+            front = LTDC_Layer1->CFBAR;
+            presented = display_presented_frames;
+            settled = Display_FrameReady();
+            __set_PRIMASK(key);
+            pixels =
+                (front == 0xC0000000u || front == 0xC003FC00u) ? (const uint16_t *)front : NULL;
+            Display_ExportPoll(pixels, presented, settled, HAL_GetTick());
+        }
+        if (saving && !display_save_state)
+            Display_OnModel(Display_GetModel(), HAL_GetTick());
+        osDelay(1);
     }
-    if(saving&&!display_save_state)Display_OnModel(Display_GetModel(),HAL_GetTick());
-    osDelay(1);
-  }
 }

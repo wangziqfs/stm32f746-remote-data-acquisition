@@ -34,10 +34,10 @@ place in RAM_region   { readwrite,
                         block CSTACK, block HEAP };
 
 /* Display DMA SRAM reservation */
-/* 中文：DMA不访问DTCM，保留8KiB专用SRAM并禁止启动时初始化旧缓冲。 */
+/* DMA不访问DTCM，保留8KiB专用SRAM并禁止启动时初始化旧缓冲。 */
 do not initialize { section .scope_dma };
 place at address mem:0x20040000 { section .scope_dma };
 
-/* 中文：SD的DMA专用SRAM紧接UART区，不占DTCM及显存。 */
+/* SD的DMA专用SRAM紧接UART区，不占DTCM及显存。 */
 do not initialize { section .sd_dma };
 place at address mem:0x20042000 { section .sd_dma };

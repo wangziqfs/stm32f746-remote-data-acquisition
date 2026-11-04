@@ -1,4 +1,4 @@
-/* 中文：USB Device MSC只读导出配置；所有内存来自静态池，不在USB中断里申请RTOS堆。 */
+/* USB Device MSC只读导出配置；所有内存来自静态池，不在USB中断里申请RTOS堆。 */
 #ifndef USBD_CONF_H
 #define USBD_CONF_H
 #include "stm32f7xx_hal.h"

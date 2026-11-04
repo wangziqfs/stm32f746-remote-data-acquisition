@@ -1,0 +1,18 @@
+[
+  {
+    "project": "display",
+    "file": "显示端完整工程_20261104.zip",
+    "bytes": 65149549,
+    "sha256": "df961b1a9c265a0da48353a6962a8d02fdb9b9c2ec90a36eb52dcede9478a050",
+    "files": 1336,
+    "zip_crc_and_all_source_hashes_verified": true
+  },
+  {
+    "project": "sender",
+    "file": "发送端完整工程_20261104.zip",
+    "bytes": 1749182,
+    "sha256": "ee63700b12c1d18fd4c128d17933ccd3724632f9c01ca88a8acc8df9e84d46d4",
+    "files": 166,
+    "zip_crc_and_all_source_hashes_verified": true
+  }
+]

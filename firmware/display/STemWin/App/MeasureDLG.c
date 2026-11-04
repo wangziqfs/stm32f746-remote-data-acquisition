@@ -19,7 +19,7 @@
 */
 
 // USER START (Optionally insert additional includes)
-/* 中文：此窗口仅包含TEXT和关闭按钮，保持主窗口恰好两个GRAPH；可在5.44继续编辑。 */
+/* 此窗口仅包含TEXT和关闭按钮，保持主窗口恰好两个GRAPH；可在5.44继续编辑。 */
 #include "display_details.h"
 #include "scope_measure.h"
 #include <stdio.h>
@@ -48,7 +48,7 @@
 
 
 // USER START (Optionally insert additional defines)
-/* 中文：所有新增业务留在USER区，GUIBuilder保存时保持测量绑定。 */
+/* 所有新增业务留在USER区，GUIBuilder保存时保持测量绑定。 */
 // USER END
 
 /*********************************************************************
@@ -61,10 +61,11 @@
 // USER START (Optionally insert additional static data)
 static WM_HWIN detail_window;
 static ScopeFrame detail_frame;
-static uint8_t detail_valid,close_armed;
-/* 中文：使用符号ID映射，工具重排编号后仍对应正确通道。 */
-static const int detail_texts[9]={ID_TEXT_0,ID_TEXT_1,ID_TEXT_2,ID_TEXT_3,ID_TEXT_4,ID_TEXT_5,ID_TEXT_6,ID_TEXT_7,ID_TEXT_8};
-static const int detail_rows[5]={ID_TEXT_1,ID_TEXT_2,ID_TEXT_3,ID_TEXT_4,ID_TEXT_5};
+static uint8_t detail_valid, close_armed;
+/* 使用符号ID映射，工具重排编号后仍对应正确通道。 */
+static const int detail_texts[9] = {ID_TEXT_0, ID_TEXT_1, ID_TEXT_2, ID_TEXT_3, ID_TEXT_4,
+                                    ID_TEXT_5, ID_TEXT_6, ID_TEXT_7, ID_TEXT_8};
+static const int detail_rows[5] = {ID_TEXT_1, ID_TEXT_2, ID_TEXT_3, ID_TEXT_4, ID_TEXT_5};
 // USER END
 
 /*********************************************************************
@@ -95,36 +96,101 @@ static const GUI_WIDGET_CREATE_INFO _aDialogCreate[] = {
 */
 
 // USER START (Optionally insert additional static code)
-/* 中文：格式化均为整数单位，不启用IAR浮点printf。 */
-static void format_frequency(char *s,size_t n,uint32_t mhz){
-  if(!mhz)snprintf(s,n,"--");
-  else if(mhz>=1000000u)snprintf(s,n,"%lu.%02lukHz",(unsigned long)(mhz/1000000u),(unsigned long)(mhz%1000000u/10000u));
-  else snprintf(s,n,"%lu.%02luHz",(unsigned long)(mhz/1000u),(unsigned long)(mhz%1000u/10u));
+/* 格式化均为整数单位，不启用IAR浮点printf。 */
+static void format_frequency(char *s, size_t n, uint32_t mhz)
+{
+    if (!mhz)
+        snprintf(s, n, "--");
+    else if (mhz >= 1000000u)
+        snprintf(s, n, "%lu.%02lukHz", (unsigned long)(mhz / 1000000u),
+                 (unsigned long)(mhz % 1000000u / 10000u));
+    else
+        snprintf(s, n, "%lu.%02luHz", (unsigned long)(mhz / 1000u),
+                 (unsigned long)(mhz % 1000u / 10u));
 }
-static void format_width(char *s,size_t n,uint32_t ns,int valid){if(!valid)snprintf(s,n,"--");else snprintf(s,n,"%lu.%luus",(unsigned long)(ns/1000u),(unsigned long)(ns%1000u/100u));}
-static void detail_refresh(void){
-  ScopeMeasurements m;unsigned ch;char line[128],freq[24],high[24],low[24];
-  if(!detail_window)return;
-  Scope_Measure(detail_valid?&detail_frame:NULL,&m);
-  for(ch=0;ch<5;ch++){
-    if(ch<2){ScopeAnalogMeasure *a=&m.analog[ch];format_frequency(freq,sizeof(freq),a->frequency_millihz);
-      if(!a->enabled)snprintf(line,sizeof(line),"CH%u  OFF / NO LINK",ch+1);
-      else snprintf(line,sizeof(line),"CH%u  f=%s  Vpp=%u.%03uV  [%u.%03u..%u.%03uV]",ch+1,freq,a->vpp_mv/1000,a->vpp_mv%1000,a->minimum_mv/1000,a->minimum_mv%1000,a->maximum_mv/1000,a->maximum_mv%1000);
-    }else{ScopeDigitalMeasure *d=&m.digital[ch-2];format_frequency(freq,sizeof(freq),d->frequency_millihz);format_width(high,sizeof(high),d->high_ns,d->high_valid);format_width(low,sizeof(low),d->low_ns,d->low_valid);
-      if(!d->enabled)snprintf(line,sizeof(line),"D%u  OFF / NO LINK",ch-1);
-      else snprintf(line,sizeof(line),"D%u  f=%s  High=%s  Low=%s",ch-1,freq,high,low);
+
+static void format_width(char *s, size_t n, uint32_t ns, int valid)
+{
+    if (!valid)
+        snprintf(s, n, "--");
+    else
+        snprintf(s, n, "%lu.%luus", (unsigned long)(ns / 1000u),
+                 (unsigned long)(ns % 1000u / 100u));
+}
+
+static void detail_refresh(void)
+{
+    ScopeMeasurements m;
+    unsigned ch;
+    char line[128], freq[24], high[24], low[24];
+    if (!detail_window)
+        return;
+    Scope_Measure(detail_valid ? &detail_frame : NULL, &m);
+    for (ch = 0; ch < 5; ch++)
+    {
+        if (ch < 2)
+        {
+            ScopeAnalogMeasure *a = &m.analog[ch];
+            format_frequency(freq, sizeof(freq), a->frequency_millihz);
+            if (!a->enabled)
+                snprintf(line, sizeof(line), "CH%u  OFF / NO LINK", ch + 1);
+            else
+                snprintf(line, sizeof(line), "CH%u  f=%s  Vpp=%u.%03uV  [%u.%03u..%u.%03uV]",
+                         ch + 1, freq, a->vpp_mv / 1000, a->vpp_mv % 1000, a->minimum_mv / 1000,
+                         a->minimum_mv % 1000, a->maximum_mv / 1000, a->maximum_mv % 1000);
+        }
+        else
+        {
+            ScopeDigitalMeasure *d = &m.digital[ch - 2];
+            format_frequency(freq, sizeof(freq), d->frequency_millihz);
+            format_width(high, sizeof(high), d->high_ns, d->high_valid);
+            format_width(low, sizeof(low), d->low_ns, d->low_valid);
+            if (!d->enabled)
+                snprintf(line, sizeof(line), "D%u  OFF / NO LINK", ch - 1);
+            else
+                snprintf(line, sizeof(line), "D%u  f=%s  High=%s  Low=%s", ch - 1, freq, high, low);
+        }
+        TEXT_SetText(WM_GetDialogItem(detail_window, detail_rows[ch]), line);
     }
-    TEXT_SetText(WM_GetDialogItem(detail_window,detail_rows[ch]),line);
-  }
-  snprintf(line,sizeof(line),"Sample interval: %uus | widths: complete pulses only",detail_valid?detail_frame.period_us:0);TEXT_SetText(WM_GetDialogItem(detail_window,ID_TEXT_6),line);
+    snprintf(line, sizeof(line), "Sample interval: %uus | widths: complete pulses only",
+             detail_valid ? detail_frame.period_us : 0);
+    TEXT_SetText(WM_GetDialogItem(detail_window, ID_TEXT_6), line);
 }
+
 WM_HWIN CreateMeasure(void);
-void Display_DetailsShow(const ScopeFrame *frame){
-  if(frame){detail_frame=*frame;detail_valid=1;}else detail_valid=0;
-  if(!detail_window)detail_window=CreateMeasure();
-  if(detail_window){WM_MakeModal(detail_window);detail_refresh();}
+
+void Display_DetailsShow(const ScopeFrame *frame)
+{
+    if (frame)
+    {
+        detail_frame = *frame;
+        detail_valid = 1;
+    }
+    else
+        detail_valid = 0;
+    if (!detail_window)
+        detail_window = CreateMeasure();
+    if (detail_window)
+    {
+        WM_MakeModal(detail_window);
+        detail_refresh();
+    }
 }
-void Display_DetailsUpdate(const ScopeFrame *frame){if(!detail_window)return;if(frame){detail_frame=*frame;detail_valid=1;}else detail_valid=0;detail_refresh();}
+
+void Display_DetailsUpdate(const ScopeFrame *frame)
+{
+    if (!detail_window)
+        return;
+    if (frame)
+    {
+        detail_frame = *frame;
+        detail_valid = 1;
+    }
+    else
+        detail_valid = 0;
+    detail_refresh();
+}
+
 // USER END
 
 /*********************************************************************
@@ -136,8 +202,8 @@ static void _cbDialog(WM_MESSAGE * pMsg) {
   int     NCode;
   int     Id;
   // USER START (Optionally insert additional variables)
-  /* 中文：按键只接受单次释放；字体使用符号ID，GUIBuilder可安全重排编号。 */
-  unsigned i;
+    /* 按键只接受单次释放；字体使用符号ID，GUIBuilder可安全重排编号。 */
+    unsigned i;
   // USER END
 
   switch (pMsg->MsgId) {
@@ -148,11 +214,20 @@ static void _cbDialog(WM_MESSAGE * pMsg) {
     hItem = WM_GetDialogItem(pMsg->hWin, ID_TEXT_0);
     TEXT_SetFont(hItem, GUI_FONT_20_ASCII);
     // USER START (Optionally insert additional code for further widget initialization)
-    detail_window=pMsg->hWin;close_armed=0;WINDOW_SetBkColor(detail_window,GUI_LIGHTGRAY);
-    /* 中文：读数长度变化时先填实色背景，避免透明TEXT残留上一帧字符。 */
-    for(i=0;i<9;i++){WM_HWIN text=WM_GetDialogItem(detail_window,detail_texts[i]);TEXT_SetFont(text,GUI_FONT_13_ASCII);TEXT_SetBkColor(text,GUI_LIGHTGRAY);TEXT_SetTextColor(text,GUI_BLACK);}
-    TEXT_SetFont(WM_GetDialogItem(detail_window,ID_TEXT_0),GUI_FONT_20_ASCII);
-    BUTTON_SetFont(WM_GetDialogItem(detail_window,ID_BUTTON_0),GUI_FONT_16_ASCII);detail_refresh();
+            detail_window = pMsg->hWin;
+            close_armed = 0;
+            WINDOW_SetBkColor(detail_window, GUI_LIGHTGRAY);
+            /* 读数长度变化时先填实色背景，避免透明TEXT残留上一帧字符。 */
+            for (i = 0; i < 9; i++)
+            {
+                WM_HWIN text = WM_GetDialogItem(detail_window, detail_texts[i]);
+                TEXT_SetFont(text, GUI_FONT_13_ASCII);
+                TEXT_SetBkColor(text, GUI_LIGHTGRAY);
+                TEXT_SetTextColor(text, GUI_BLACK);
+            }
+            TEXT_SetFont(WM_GetDialogItem(detail_window, ID_TEXT_0), GUI_FONT_20_ASCII);
+            BUTTON_SetFont(WM_GetDialogItem(detail_window, ID_BUTTON_0), GUI_FONT_16_ASCII);
+            detail_refresh();
     // USER END
     break;
   case WM_NOTIFY_PARENT:
@@ -163,16 +238,25 @@ static void _cbDialog(WM_MESSAGE * pMsg) {
       switch(NCode) {
       case WM_NOTIFICATION_CLICKED:
         // USER START (Optionally insert code for reacting on notification message)
-        close_armed=1;
+                            close_armed = 1;
         // USER END
         break;
       case WM_NOTIFICATION_RELEASED:
         // USER START (Optionally insert code for reacting on notification message)
-        if(close_armed){WM_HWIN closing=detail_window;close_armed=0;detail_window=0;WM_MakeModal(0);WM_DeleteWindow(closing);}
+                            if (close_armed)
+                            {
+                                WM_HWIN closing = detail_window;
+                                close_armed = 0;
+                                detail_window = 0;
+                                WM_MakeModal(0);
+                                WM_DeleteWindow(closing);
+                            }
         // USER END
         break;
       // USER START (Optionally insert additional code for further notification handling)
-      case WM_NOTIFICATION_MOVED_OUT:close_armed=0;break;
+                        case WM_NOTIFICATION_MOVED_OUT:
+                            close_armed = 0;
+                            break;
       // USER END
       }
       break;

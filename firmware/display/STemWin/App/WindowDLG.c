@@ -19,7 +19,7 @@
 */
 
 // USER START (Optionally insert additional includes)
-/* 中文：GUIBuilder保留此接合头文件；布局和业务绘图分别维护。 */
+/* GUIBuilder保留此接合头文件；布局和业务绘图分别维护。 */
 #include "display_view.h"
 // USER END
 
@@ -58,10 +58,10 @@
 
 
 // USER START (Optionally insert additional defines)
-/* 中文：提高题新增MEAS与SAVE按钮，PWM缩为56像素；两个GRAPH及其坐标保留。 */
-/* 中文：时基单位统一ms/div；每帧50点显示一个完整时间主格，模拟和数字横轴相同。 */
-/* 中文：本次界面修改：新增ID_TEXT_10为Channels标题；状态TEXT_6右移至356；下拉框高度由18改24。 */
-/* 中文：生成表内不插入额外注释，以兼容GUIBuilder严格读取；业务及说明均放在USER区。 */
+/* 提高题新增MEAS与SAVE按钮，PWM缩为56像素；两个GRAPH及其坐标保留。 */
+/* 时基单位统一ms/div；每帧50点显示一个完整时间主格，模拟和数字横轴相同。 */
+/* 本次界面修改：新增ID_TEXT_10为Channels标题；状态TEXT_6右移至356；下拉框高度由18改24。 */
+/* 生成表内不插入额外注释，以兼容GUIBuilder严格读取；业务及说明均放在USER区。 */
 // USER END
 
 /*********************************************************************
@@ -72,15 +72,18 @@
 */
 
 // USER START (Optionally insert additional static data)
-/* 中文：明确映射实际生成ID；复选框ID存在间隔，不能使用连续编号推算。 */
+/* 明确映射实际生成ID；复选框ID存在间隔，不能使用连续编号推算。 */
 static const DisplayViewIds _viewIds = {
-  { ID_GRAPH_0, ID_GRAPH_1 },
-  { ID_TEXT_0, ID_TEXT_1, ID_TEXT_2, ID_TEXT_3, ID_TEXT_4 },
-  ID_TEXT_6, ID_DROPDOWN_0,
-  { ID_TEXT_8, ID_TEXT_9 },
-  { ID_CHECKBOX_0, ID_CHECKBOX_1, ID_CHECKBOX_2, ID_CHECKBOX_3, ID_CHECKBOX_4 },
-  ID_BUTTON_0, ID_TEXT_5, ID_BUTTON_1, ID_BUTTON_2
-};
+    {ID_GRAPH_0, ID_GRAPH_1},
+    {ID_TEXT_0, ID_TEXT_1, ID_TEXT_2, ID_TEXT_3, ID_TEXT_4},
+    ID_TEXT_6,
+    ID_DROPDOWN_0,
+    {ID_TEXT_8, ID_TEXT_9},
+    {ID_CHECKBOX_0, ID_CHECKBOX_1, ID_CHECKBOX_2, ID_CHECKBOX_3, ID_CHECKBOX_4},
+    ID_BUTTON_0,
+    ID_TEXT_5,
+    ID_BUTTON_1,
+    ID_BUTTON_2};
 // USER END
 
 /*********************************************************************
@@ -135,8 +138,8 @@ static void _cbDialog(WM_MESSAGE * pMsg) {
   int     NCode;
   int     Id;
   // USER START (Optionally insert additional variables)
-  /* 中文：父窗口统一转发控件通知，绑定层过滤程序回填及重复释放事件。 */
-  Display_ViewNotify(pMsg);
+    /* 父窗口统一转发控件通知，绑定层过滤程序回填及重复释放事件。 */
+    Display_ViewNotify(pMsg);
   // USER END
 
   switch (pMsg->MsgId) {
@@ -174,8 +177,8 @@ static void _cbDialog(WM_MESSAGE * pMsg) {
     hItem = WM_GetDialogItem(pMsg->hWin, ID_CHECKBOX_4);
     CHECKBOX_SetText(hItem, "D3");
     // USER START (Optionally insert additional code for further widget initialization)
-    /* 中文：在自动生成的下拉选项、复选框文字初始化后，接入真实后台与两图绘制。 */
-    Display_ViewInit(pMsg->hWin, &_viewIds);
+            /* 在自动生成的下拉选项、复选框文字初始化后，接入真实后台与两图绘制。 */
+            Display_ViewInit(pMsg->hWin, &_viewIds);
     // USER END
     break;
   case WM_NOTIFY_PARENT:

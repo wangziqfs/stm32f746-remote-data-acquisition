@@ -1,20 +1,121 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>波形档案 · 远程数据采集</title><link rel="stylesheet" href="style.css"></head>
-<body>
-<header><div><span class="eyebrow">REMOTE DATA ACQUISITION</span><h1>波形档案<span>离线解析工作台</span></h1></div><span class="pill">● 本地处理 · 无需联网</span></header>
-<main>
-<aside>
- <section class="card upload" id="drop"><div class="icon">↥</div><h2>打开采集记录</h2><p>拖入同一编号的 CSV 与 BMP<br>也可以一次选择多组文件</p><label class="primary" for="files">选择文件</label><input id="files" type="file" accept=".csv,.bmp" multiple hidden><div id="message" role="status">从SD卡或USB导出文件后，在这里打开。</div></section>
- <section class="card"><h2>当前记录</h2><select id="captures" aria-label="选择快照" disabled><option>尚未打开</option></select><dl><dt>快照编号</dt><dd id="captureId">—</dd><dt>时间窗口</dt><dd id="span">—</dd><dt>采样间隔</dt><dd id="interval">—</dd><dt>点数</dt><dd id="points">—</dd></dl><p class="hint">每个文件是一份独立快照，记录之间不连续。</p></section>
- <section class="card"><h2>显示通道</h2><div id="channels"></div><label class="range-label">模拟电压范围<select id="scale"><option value="fixed">0～3.3 V</option><option value="auto">按当前数据调整</option></select></label></section>
- <section class="card"><h2>光标读数</h2><p class="hint">在任一绘图区点击放置A、B；拖动平移，滚轮缩放。</p><div id="cursorReadout">尚未放置光标</div><button id="clearCursors">清除光标</button></section>
-</aside>
-<article>
- <div class="toolbar"><div><span class="live-dot"></span><strong id="filename">等待文件</strong></div><nav><button id="zoomIn" title="放大">＋</button><button id="zoomOut" title="缩小">−</button><button id="fit">完整窗口</button></nav></div>
- <section class="plot-card"><div class="plot-title"><h2>模拟波形</h2><span>CH1 · CH2 / V</span></div><canvas id="analog" aria-label="模拟波形绘图区"></canvas></section>
- <section class="plot-card"><div class="plot-title"><h2>数字波形</h2><span>D1 · D2 · D3 / 高低电平</span></div><canvas id="digital" aria-label="数字波形绘图区"></canvas></section>
- <section class="card results"><div class="section-head"><h2>测量结果</h2><span id="resolution">无信号或窗口不足时显示 —</span></div><div id="analogMeasures" class="analog-measures"></div><table><thead><tr><th>数字通道</th><th>频率</th><th>高电平宽度</th><th>低电平宽度</th></tr></thead><tbody id="digitalMeasures"></tbody></table><p class="hint">脉宽只统计完整电平段。读数受采样间隔限制；小数位不代表额外测量精度。</p></section>
- <section class="card"><div class="section-head"><h2>板上原始截图</h2><span id="bmpStatus">尚未选择对应BMP</span></div><div class="image-wrap"><img id="bmp" alt="与当前快照同编号的板上BMP截图" hidden><p id="bmpEmpty">加入同编号BMP后，可对照采样曲线与板上画面。</p></div></section>
-</article>
-</main><footer>仅解析已保存文件 · 采集、显示及保存由开发板独立完成</footer>
-<script src="parser.js"></script><script src="app.js"></script></body></html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>波形档案 · 远程数据采集</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <div>
+                <span class="eyebrow">REMOTE DATA ACQUISITION</span>
+                <h1>波形档案<span>离线解析工作台</span></h1>
+            </div>
+            <span class="pill">● 本地处理 · 无需联网</span>
+        </header>
+        <main>
+            <aside>
+                <section class="card upload" id="drop">
+                    <div class="icon">↥</div>
+                    <h2>打开采集记录</h2>
+                    <p>拖入同一编号的 CSV 与 BMP<br />也可以一次选择多组文件</p>
+                    <label class="primary" for="files">选择文件</label
+                    ><input id="files" type="file" accept=".csv,.bmp" multiple hidden />
+                    <div id="message" role="status">从SD卡或USB导出文件后，在这里打开。</div>
+                </section>
+                <section class="card">
+                    <h2>当前记录</h2>
+                    <select id="captures" aria-label="选择快照" disabled>
+                        <option>尚未打开</option>
+                    </select>
+                    <dl>
+                        <dt>快照编号</dt>
+                        <dd id="captureId">—</dd>
+                        <dt>时间窗口</dt>
+                        <dd id="span">—</dd>
+                        <dt>采样间隔</dt>
+                        <dd id="interval">—</dd>
+                        <dt>点数</dt>
+                        <dd id="points">—</dd>
+                    </dl>
+                    <p class="hint">每个文件是一份独立快照，记录之间不连续。</p>
+                </section>
+                <section class="card">
+                    <h2>显示通道</h2>
+                    <div id="channels"></div>
+                    <label class="range-label"
+                        >模拟电压范围<select id="scale">
+                            <option value="fixed">0～3.3 V</option>
+                            <option value="auto">按当前数据调整</option>
+                        </select></label
+                    >
+                </section>
+                <section class="card">
+                    <h2>光标读数</h2>
+                    <p class="hint">在任一绘图区点击放置A、B；拖动平移，滚轮缩放。</p>
+                    <div id="cursorReadout">尚未放置光标</div>
+                    <button id="clearCursors">清除光标</button>
+                </section>
+            </aside>
+            <article>
+                <div class="toolbar">
+                    <div><span class="live-dot"></span><strong id="filename">等待文件</strong></div>
+                    <nav>
+                        <button id="zoomIn" title="放大">＋</button
+                        ><button id="zoomOut" title="缩小">−</button
+                        ><button id="fit">完整窗口</button>
+                    </nav>
+                </div>
+                <section class="plot-card">
+                    <div class="plot-title">
+                        <h2>模拟波形</h2>
+                        <span>CH1 · CH2 / V</span>
+                    </div>
+                    <canvas id="analog" aria-label="模拟波形绘图区"></canvas>
+                </section>
+                <section class="plot-card">
+                    <div class="plot-title">
+                        <h2>数字波形</h2>
+                        <span>D1 · D2 · D3 / 高低电平</span>
+                    </div>
+                    <canvas id="digital" aria-label="数字波形绘图区"></canvas>
+                </section>
+                <section class="card results">
+                    <div class="section-head">
+                        <h2>测量结果</h2>
+                        <span id="resolution">无信号或窗口不足时显示 —</span>
+                    </div>
+                    <div id="analogMeasures" class="analog-measures"></div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>数字通道</th>
+                                <th>频率</th>
+                                <th>高电平宽度</th>
+                                <th>低电平宽度</th>
+                            </tr>
+                        </thead>
+                        <tbody id="digitalMeasures"></tbody>
+                    </table>
+                    <p class="hint">
+                        脉宽只统计完整电平段。读数受采样间隔限制；小数位不代表额外测量精度。
+                    </p>
+                </section>
+                <section class="card">
+                    <div class="section-head">
+                        <h2>板上原始截图</h2>
+                        <span id="bmpStatus">尚未选择对应BMP</span>
+                    </div>
+                    <div class="image-wrap">
+                        <img id="bmp" alt="与当前快照同编号的板上BMP截图" hidden />
+                        <p id="bmpEmpty">加入同编号BMP后，可对照采样曲线与板上画面。</p>
+                    </div>
+                </section>
+            </article>
+        </main>
+        <footer>仅解析已保存文件 · 采集、显示及保存由开发板独立完成</footer>
+        <script src="parser.js"></script>
+        <script src="app.js"></script>
+    </body>
+</html>

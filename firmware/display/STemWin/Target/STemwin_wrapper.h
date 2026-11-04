@@ -1,4 +1,4 @@
-  /**
+/**
   ******************************************************************************
   * @file    STemWin_wrapper.h
   * @author  MCD Application Team
@@ -42,7 +42,7 @@
   *
   ******************************************************************************
   */
-  
+
 #include "main.h"
 #include "GUIDRV_Lin.h"
 #include <stdint.h>
@@ -53,15 +53,14 @@
 /* Exported types ------------------------------------------------------------*/
 typedef struct
 {
-  int32_t      address;          
-  int32_t      pending_buffer;   
-  int32_t      buffer_index;     
-  int32_t      xSize;            
-  int32_t      ySize;            
-  int32_t      BytesPerPixel;
-  LCD_API_COLOR_CONV   *pColorConvAPI;
-}
-LCD_LayerPropTypedef;
+    int32_t address;
+    int32_t pending_buffer;
+    int32_t buffer_index;
+    int32_t xSize;
+    int32_t ySize;
+    int32_t BytesPerPixel;
+    LCD_API_COLOR_CONV *pColorConvAPI;
+} LCD_LayerPropTypedef;
 
 void GRAPHICS_HW_Init(void);
 void GRAPHICS_Init(void);

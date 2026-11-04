@@ -46,3 +46,12 @@ GitHub网页不会直接运行本地HTML。下载仓库后保留HTML、CSS、JS�
 ## 完整下载
 
 [仓库所有源码与资料 ZIP](https://github.com/wangziqfs/stm32f746-remote-data-acquisition/archive/refs/heads/main.zip) · [完整学习包分卷与一键合并](downloads) · [Word课程报告](docs/report/学号_姓名_远程数据采集系统显示端_设计报告.docx)
+
+## 2026-11-04 当前双板完整备份
+
+当前源码已同步 10 月 31 日完成的排版与说明注释整理。
+
+- [两个完整工程压缩包与校验文件](downloads/snapshot-20261104)
+- [本次保存与测试记录](docs/validation/snapshot-20261104)
+
+展开工程位于 firmware/display 与 firmware/sender；较早学习包和代码附录仍为当时的快照。

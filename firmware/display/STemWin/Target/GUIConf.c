@@ -1,4 +1,4 @@
-﻿  /**
+﻿/**
   ******************************************************************************
   * @file    GUIConf.c
   * @author  MCD Application Team
@@ -55,7 +55,7 @@
 //
 // Define the available number of bytes available for the GUI
 //
-#define GUI_NUMBYTES (512u * 1024u) /* 中文：512KiB，实际来自外部SDRAM。 */
+#define GUI_NUMBYTES (512u * 1024u) /* 512KiB，实际来自外部SDRAM。 */
 
 /*********************************************************************
 *
@@ -65,7 +65,7 @@
 */
 
 /* 32 bit aligned memory area */
-/* 中文：不用内部静态数组；外部GUI堆与显存分开，避免片内RAM溢出。 */
+/* 不用内部静态数组；外部GUI堆与显存分开，避免片内RAM溢出。 */
 
 /*********************************************************************
 *
@@ -84,8 +84,7 @@
 void GUI_X_Config(void)
 {
 
-  GUI_ALLOC_AssignMemory((void *)0xC0100000u, GUI_NUMBYTES);
-
+    GUI_ALLOC_AssignMemory((void *)0xC0100000u, GUI_NUMBYTES);
 }
 
 /*************************** End of file ****************************/

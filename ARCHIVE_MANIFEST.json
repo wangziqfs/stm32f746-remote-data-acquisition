@@ -1248,6 +1248,30 @@
     "sha256": "8920ee325d992f4e6a95c5c6e35eac4d861816eec7a8b16cb1f0f0b9ab5b877c"
   },
   {
+    "path": "downloads/snapshot-20261104/SHA256SUMS.txt",
+    "source": "snapshot-20261104",
+    "bytes": 204,
+    "sha256": "e64587e32bf69b0bb6f9054879e1ff47e86e76472f05f72c7aa2800642dd1b30"
+  },
+  {
+    "path": "downloads/snapshot-20261104/使用说明.txt",
+    "source": "snapshot-20261104",
+    "bytes": 687,
+    "sha256": "204b564a3a47b76aa6529727f8e6961be7c0a00845895b67811a122e66840e3b"
+  },
+  {
+    "path": "downloads/snapshot-20261104/发送端完整工程_20261104.zip",
+    "source": "snapshot-20261104",
+    "bytes": 1749182,
+    "sha256": "ee63700b12c1d18fd4c128d17933ccd3724632f9c01ca88a8acc8df9e84d46d4"
+  },
+  {
+    "path": "downloads/snapshot-20261104/备份清单.json",
+    "source": "snapshot-20261104",
+    "bytes": 536,
+    "sha256": "07c154ecf4bb9ebc2ba5d90db2d952bdc43447c27a41faf6e985d7ef6c09d0d7"
+  },
+  {
     "path": "firmware/display/.clang-format",
     "source": "snapshot-20261104",
     "bytes": 755,

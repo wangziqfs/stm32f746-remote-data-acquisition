@@ -1,0 +1,10 @@
+2026-11-04 双板完整代码备份
+
+显示端：解压显示端压缩包，用 IAR 8.32 打开 xiansd/EWARM/Project.eww。
+发送端：解压发送端压缩包，在 STM32CubeIDE 中导入 fasong 工程。
+
+两个 ZIP 分别包含当前工程源码、库、配置、说明、测试和 artifacts 编译产物；SNAPSHOT_MANIFEST.json 保存逐文件 SHA256。
+CubeMX 5.4 显示端重新生成后按工程说明运行 tools/restore_display.py；旧 .mxproject 不携带到新目录。
+本次保存包含 10 月 31 日完成的代码排版及注释整理。历史学习包仍保留当时的源码快照。
+
+仓库：https://github.com/wangziqfs/stm32f746-remote-data-acquisition
